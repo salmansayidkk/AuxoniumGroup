@@ -40,7 +40,7 @@
 - ✅ Other Emirates: 3-5 hours
 
 **Contact:**
-- ✅ Operator: Sayed
+- ✅ Operator: Suhaib
 - ✅ WhatsApp: +971563536545
 
 ---
@@ -141,7 +141,7 @@ AED 2,380 - 3,220
 ⏱️ Timeline: 5-12 days
 ✅ Warranty: 12 months
 
-Ready to proceed? Contact Sayed on WhatsApp!
+Ready to proceed? Contact Suhaib on WhatsApp!
 ```
 
 ### **Example 3: Project Portfolio**
@@ -178,7 +178,7 @@ Ask about specific locations!
 • Dubai: 2-3 hours
 • Sharjah: 2-3 hours
 
-Contact Sayed immediately!
+Contact Suhaib immediately!
 ```
 
 ---
@@ -240,7 +240,7 @@ document.addEventListener('DOMContentLoaded', function() {
 ```javascript
 this.data = {
   company: 'Auxonium General Contracting LLC',
-  operator: 'Sayed',
+  operator: 'Suhaib',
   whatsapp: '971563536545',
   mainBase: 'Abu Dhabi',
   
@@ -336,7 +336,7 @@ detectIntent(msg) {
 Edit in `smart-chatbot-v3.js`:
 ```javascript
 this.data = {
-  operator: 'Sayed', // Change here
+  operator: 'Suhaib', // Change here
   // ...
 };
 ```
@@ -417,7 +417,7 @@ services: {
 - [✅] All 6 pages have smart chatbot
 - [✅] Emergency responses work
 - [✅] WhatsApp number is +971563536545
-- [✅] Operator name is Sayed
+- [✅] Operator name is Suhaib
 
 ---
 
@@ -430,7 +430,7 @@ Your website now has a **professional, accurate, and consistent chatbot** that:
 - 📊 **Shows correct project counts** (45 total)
 - 🏢 **Highlights Abu Dhabi as main base**
 - ⚡ **No location surcharges** - equal pricing
-- 👤 **Operator: Sayed**
+- 👤 **Operator: Suhaib**
 - 📞 **WhatsApp: +971563536545**
 - 🌐 **Works on all pages consistently**
 

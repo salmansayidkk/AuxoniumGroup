@@ -9,7 +9,7 @@
   top: 0;
   z-index: 1000;
   backdrop-filter: blur(12px);
-  background: rgba(15, 23, 42, 0.95); /* More solid on mobile */
+  background: rgba(15, 23, 42, 0.95);
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   -webkit-backdrop-filter: blur(12px); /* Safari support */
 }
@@ -381,14 +381,48 @@
   }
 }
 
-/* === ADDITIONAL RESPONSIVE ENHANCEMENTS === */
-
-/* Ensure proper viewport handling */
-@viewport {
-  width: device-width;
-  zoom: 1.0;
-  min-zoom: 0.5;
-  max-zoom: 3.0;
+/* === COMPREHENSIVE MOBILE TEXT CONTAINMENT === */
+@media (max-width: 768px) {
+  /* Prevent all text overflow */
+  * {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    -webkit-hyphens: auto;
+    -moz-hyphens: auto;
+    hyphens: auto;
+  }
+  
+  /* Ensure no horizontal scroll */
+  html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+  }
+  
+  /* Container fixes */
+  .max-w-7xl, .container, .hero-content, section {
+    overflow-x: hidden;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  
+  /* Text elements */
+  h1, h2, h3, h4, h5, h6, p, span, div {
+    max-width: 100%;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+  
+  /* Flex and grid containers */
+  .flex, .grid {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+  
+  /* Button groups */
+  .hero-cta-group, .flex.gap-4, .flex.gap-3 {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
 }
 
 /* Better text rendering on mobile */
@@ -443,6 +477,67 @@
   }
 }
 
+/* === HERO SECTION MOBILE FIXES === */
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: auto;
+    padding: 4rem 0 3rem;
+    overflow-x: hidden;
+  }
+
+  .hero-content {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+    max-width: 100% !important;
+  }
+
+  .hero-title {
+    font-size: 1.875rem;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+  }
+
+  .hero-subtitle {
+    font-size: 0.9375rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+  }
+
+  .hero-cta-group {
+    flex-direction: column;
+    gap: 0.75rem;
+    width: 100%;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+    max-width: 100%;
+    justify-content: center;
+  }
+  
+  /* Trust indicator mobile fix */
+  .trust-indicator {
+    font-size: 0.8125rem;
+    padding: 0.625rem 1rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+  }
+  
+  .trust-indicator span {
+    white-space: normal;
+    word-wrap: break-word;
+  }
+}
+
 /* === SMALL PHONES (up to 480px) === */
 @media (max-width: 480px) {
   .section-title {
@@ -464,6 +559,30 @@
   
   .service-image {
     height: 8rem !important;
+  }
+  
+  /* Trust indicator specific fix for very small screens */
+  .trust-indicator {
+    font-size: 0.75rem !important;
+    padding: 0.5rem 0.75rem !important;
+    margin-bottom: 1rem !important;
+    white-space: normal !important;
+    line-height: 1.4 !important;
+    text-align: center !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 0.25rem !important;
+  }
+  
+  .trust-indicator .pulse-dot {
+    margin-bottom: 0.25rem;
+  }
+  
+  .trust-indicator span {
+    white-space: normal !important;
+    word-wrap: break-word !important;
+    text-align: center !important;
   }
 }
 

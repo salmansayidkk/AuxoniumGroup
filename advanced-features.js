@@ -199,7 +199,7 @@ function requestDetailedQuote() {
 class LiveChatStatus {
   constructor() {
     this.operators = [
-      { name: 'Sayed', avatar: 'S', status: 'online', responseTime: '2 min' },
+      { name: 'Suhaib', avatar: 'S', status: 'online', responseTime: '2 min' },
       { name: 'Sara', avatar: 'Sa', status: 'online', responseTime: '5 min' },
       { name: 'Support Team', avatar: '🛠️', status: 'online', responseTime: '3 min' }
     ];
@@ -295,19 +295,19 @@ class SocialProofNotifications {
     `;
     
     popup.innerHTML = `
-      <div style="display: flex; align-items: center; gap: 0.75rem;">
-        <div style="width: 2.5rem; height: 2.5rem; background: linear-gradient(135deg, #0ea5e9, #10b981); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; color: white; flex-shrink: 0;">
+      <div class="notification-content">
+        <div class="notification-avatar" style="width: 2.5rem; height: 2.5rem; background: linear-gradient(135deg, #0ea5e9, #10b981); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; color: white; flex-shrink: 0;">
           ${notification.avatar}
         </div>
-        <div style="flex: 1; min-width: 0;">
-          <div style="font-weight: 600; font-size: 0.875rem; color: white; margin-bottom: 0.125rem;">
+        <div class="notification-text">
+          <div class="notification-name">
             ${notification.name} from ${notification.location}
           </div>
-          <div style="font-size: 0.8125rem; color: #94a3b8;">
+          <div class="notification-service">
             just requested ${notification.service}
           </div>
         </div>
-        <div style="font-size: 0.75rem; color: #64748b; white-space: nowrap;">
+        <div class="notification-time">
           ${notification.time}
         </div>
       </div>
@@ -382,10 +382,76 @@ style.textContent = `
   
   @media (max-width: 768px) {
     #social-proof-popup {
-      left: 1rem !important;
-      right: 1rem !important;
-      max-width: calc(100vw - 2rem) !important;
+      left: 0.75rem !important;
+      right: 0.75rem !important;
+      max-width: calc(100vw - 1.5rem) !important;
       bottom: 5rem !important;
+      padding: 0.875rem 1rem !important;
+    }
+    
+    #social-proof-popup .notification-content {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    
+    #social-proof-popup .notification-text {
+      flex: 1;
+      min-width: 0;
+      overflow: hidden;
+    }
+    
+    #social-proof-popup .notification-name {
+      font-weight: 600;
+      font-size: 0.8125rem;
+      color: white;
+      margin-bottom: 0.125rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    
+    #social-proof-popup .notification-service {
+      font-size: 0.75rem;
+      color: #94a3b8;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    
+    #social-proof-popup .notification-time {
+      font-size: 0.6875rem;
+      color: #64748b;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    #social-proof-popup {
+      left: 0.5rem !important;
+      right: 0.5rem !important;
+      max-width: calc(100vw - 1rem) !important;
+      padding: 0.75rem 0.875rem !important;
+      bottom: 4.5rem !important;
+    }
+    
+    #social-proof-popup .notification-avatar {
+      width: 2rem !important;
+      height: 2rem !important;
+      font-size: 1.25rem !important;
+    }
+    
+    #social-proof-popup .notification-name {
+      font-size: 0.75rem !important;
+    }
+    
+    #social-proof-popup .notification-service {
+      font-size: 0.6875rem !important;
+    }
+    
+    #social-proof-popup .notification-time {
+      font-size: 0.625rem !important;
     }
   }
 `;

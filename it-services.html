@@ -604,6 +604,7 @@
       <div class="flex flex-wrap justify-center gap-3 mb-12">
         <button onclick="scrollToSection('infrastructure')" class="category-btn px-4 py-2 bg-white/5 hover:bg-brand/20 border border-white/10 rounded-lg text-sm font-medium">🏢 Infrastructure</button>
         <button onclick="scrollToSection('cloud')" class="category-btn px-4 py-2 bg-white/5 hover:bg-brand/20 border border-white/10 rounded-lg text-sm font-medium">☁️ Cloud Services</button>
+        <button onclick="scrollToSection('automation')" class="category-btn px-4 py-2 bg-white/5 hover:bg-brand/20 border border-white/10 rounded-lg text-sm font-medium">🤖 AI Automation</button>
         <button onclick="scrollToSection('security')" class="category-btn px-4 py-2 bg-white/5 hover:bg-brand/20 border border-white/10 rounded-lg text-sm font-medium">🛡️ Security & SOC</button>
         <button onclick="scrollToSection('support')" class="category-btn px-4 py-2 bg-white/5 hover:bg-brand/20 border border-white/10 rounded-lg text-sm font-medium">📞 Support Models</button>
       </div>
@@ -858,6 +859,83 @@
               <li>✓ Auto-scaling and scheduling policies</li>
               <li>✓ Ongoing cost monitoring and alerts</li>
             </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- AI Automation Section -->
+      <div id="automation" class="mb-16 mt-16">
+        <h3 class="text-2xl font-bold mb-8 text-center" style="border-bottom: 2px solid rgba(139, 92, 246, 0.3); padding-bottom: 1rem; display: inline-block;">🤖 AI Automation Solutions</h3>
+        <p class="text-center text-slate-400 mb-8 max-w-2xl mx-auto">Intelligent workflow automation using cutting-edge tools like n8n to streamline business processes and marketing strategies.</p>
+        
+        <div class="grid md:grid-cols-2 gap-8 mb-8">
+          <!-- n8n Workflow Automation -->
+          <div class="card">
+            <img src="https://crosstechcom.com/wp-content/uploads/2025/04/vietnam_sectoral_ai_applications.webp"
+              alt="n8n Workflow Automation" class="service-image" loading="lazy" decoding="async">
+            <h3 class="text-2xl font-bold mb-3">🔄 Workflow Automation with n8n</h3>
+            <p class="text-slate-300 mb-4">Automate repetitive tasks and integrate disparate systems with our n8n workflow automation solutions. Reduce manual effort and eliminate errors.</p>
+            <details>
+              <summary>Automation Capabilities</summary>
+              <ul class="mt-3 space-y-2 text-slate-300">
+                <li>✓ Data synchronization between platforms</li>
+                <li>✓ Automated report generation and distribution</li>
+                <li>✓ Customer onboarding workflows</li>
+                <li>✓ Lead qualification and routing</li>
+                <li>✓ Invoice processing automation</li>
+                <li>✓ Employee offboarding procedures</li>
+                <li>✓ Social media post scheduling</li>
+                <li>✓ Email campaign automation</li>
+                <li>✓ CRM data enrichment</li>
+                <li>✓ System monitoring and alerting</li>
+                <li>✓ File processing and organization</li>
+                <li>✓ Custom API integrations</li>
+              </ul>
+            </details>
+          </div>
+
+          <!-- Marketing Automation -->
+          <div class="card">
+            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1200&q=80"
+              alt="Marketing Strategy Automation" class="service-image" loading="lazy" decoding="async">
+            <h3 class="text-2xl font-bold mb-3">📈 Marketing Strategy Automation</h3>
+            <p class="text-slate-300 mb-4">Supercharge your marketing efforts with AI-driven automation that personalizes customer experiences and optimizes campaign performance.</p>
+            <details>
+              <summary>Marketing Solutions</summary>
+              <ul class="mt-3 space-y-2 text-slate-300">
+                <li>✓ Email drip campaigns with dynamic content</li>
+                <li>✓ Lead scoring and nurturing workflows</li>
+                <li>✓ Social media content scheduling</li>
+                <li>✓ Personalized product recommendations</li>
+                <li>✓ Customer segmentation automation</li>
+                <li>✓ A/B testing campaign management</li>
+                <li>✓ Conversion tracking and attribution</li>
+                <li>✓ Retargeting campaign automation</li>
+                <li>✓ Customer journey mapping</li>
+                <li>✓ ROI analytics and reporting</li>
+                <li>✓ Chatbot lead qualification</li>
+                <li>✓ Dynamic pricing strategies</li>
+              </ul>
+            </details>
+          </div>
+        </div>
+
+        <!-- Automation Benefits -->
+        <div class="grid md:grid-cols-3 gap-8 mb-8">
+          <div class="card text-center">
+            <div class="text-4xl mb-4 text-center mx-auto">⏱️</div>
+            <h4 class="text-xl font-bold mb-3">Time Savings</h4>
+            <p class="text-slate-300">Automate routine tasks and reclaim valuable hours for strategic initiatives.</p>
+          </div>
+          <div class="card text-center">
+            <div class="text-4xl mb-4 text-center mx-auto">📉</div>
+            <h4 class="text-xl font-bold mb-3">Cost Reduction</h4>
+            <p class="text-slate-300">Reduce operational costs by eliminating manual processes and human error.</p>
+          </div>
+          <div class="card text-center">
+            <div class="text-4xl mb-4 text-center mx-auto">🚀</div>
+            <h4 class="text-xl font-bold mb-3">Scalability</h4>
+            <p class="text-slate-300">Handle growing workloads effortlessly with automated scaling solutions.</p>
           </div>
         </div>
       </div>
@@ -1330,11 +1408,11 @@
       <div class="chatbot-suggestions">
         <button class="suggestion-btn" onclick="sendSuggestion('Office IT setup')">Office setup</button>
         <button class="suggestion-btn" onclick="sendSuggestion('AWS or Azure cloud services')">Cloud (AWS/Azure)</button>
+        <button class="suggestion-btn" onclick="sendSuggestion('AI workflow automation')">AI Automation</button>
         <button class="suggestion-btn" onclick="sendSuggestion('Microsoft 365 migration')">Microsoft 365</button>
         <button class="suggestion-btn" onclick="sendSuggestion('SOC monitoring services')">SOC & Security</button>
         <button class="suggestion-btn" onclick="sendSuggestion('CCTV installation')">CCTV</button>
         <button class="suggestion-btn" onclick="sendSuggestion('AMC or remote support')">AMC/Support</button>
-        <button class="suggestion-btn" onclick="sendSuggestion('Request an IT quote')">Request quote</button>
       </div>
       <form id="chatForm" class="chatbot-input-container" onsubmit="sendMessage(event)">
         <input id="chatInput" type="text" placeholder="Type your message..." class="chatbot-input" autocomplete="off">
@@ -1403,11 +1481,14 @@
         else if (lowerMsg.includes('hardware') || lowerMsg.includes('os') || lowerMsg.includes('install')) {
           response = '🖥️ Hardware & OS Services:\n🔧 Procurement & Setup:\n• Laptop/desktop procurement\n• Windows/Linux installation\n• Driver updates\n• System optimization\n• Performance tuning\n\n🏢 For:\n• Businesses\n• Educational institutions\n• Government\n• Individuals\n\n⏱️ Turnaround: Same-day\n📍 Service: All UAE\n\nQuantity and models needed?';
         }
+        else if (lowerMsg.includes('automation') || lowerMsg.includes('workflow') || (lowerMsg.includes('ai') && lowerMsg.includes('automation'))) {
+          response = '🤖 AI Workflow Automation:\n\nTransform your business with intelligent automation:\n\n🔄 n8n Workflow Solutions:\n• VIP customer journey automation\n• Smart email workflows with personalization\n• Lead qualification and routing\n• Report generation and distribution\n• CRM data enrichment\n• Custom API integrations\n\n📈 Marketing Automation:\n• High-converting email drip campaigns\n• Social media scheduling\n• Lead scoring and nurturing\n• Personalized recommendations\n• Customer segmentation\n• ROI analytics and reporting\n\n⏱️ Key Benefits:\n• Save 100+ hours/month\n• Reduce manual errors by 95%\n• Increase customer retention by 85%\n• Boost lifetime value by 120%\n\nWhat business processes would you like to automate?';
+        }
         else if (lowerMsg.includes('quote') || lowerMsg.includes('estimate') || lowerMsg.includes('price') || lowerMsg.includes('cost')) {
           response = '💰 IT Service Pricing:\n\n💻 Competitive UAE Rates:\n• Base Call-out: AED 350\n• Per Square Meter: AED 30\n• Remote Support: From AED 150/hr\n• Cloud Setup: From AED 1,000\n• CCTV Installation: From AED 200/camera\n• AMC Packages: From AED 500/month\n\n✨ EQUAL PRICING:\nNo location surcharges across UAE!\n\n📝 Please share:\n1. Service type needed\n2. Project size/location\n3. Timeline requirements\n\nOr click "Request Quote" above for detailed proposal!';
         }
         else {
-          response = '💻 Auxonium IT Specialists:\n\nWe provide comprehensive IT solutions:\n\n🏢 Office Setup\n☁️ Cloud Services (AWS/Azure)\n💼 Microsoft 365\n🛡️ Security & SOC\n🌐 Networking & Cabling\n🖥️ Servers & Virtualization\n📹 CCTV & Surveillance\n📋 AMC & Remote Support\n\n📍 Coverage: All UAE Emirates\n📦 Projects: 30+ completed\n👷 Operator: Sayed (2-min response)\n\nWhat specific IT service do you need?';
+          response = '💻 Auxonium IT Specialists:\n\nWe provide comprehensive IT solutions:\n\n🏢 Office Setup\n☁️ Cloud Services (AWS/Azure)\n🤖 AI Workflow Automation\n💼 Microsoft 365\n🛡️ Security & SOC\n🌐 Networking & Cabling\n🖥️ Servers & Virtualization\n📹 CCTV & Surveillance\n📋 AMC & Remote Support\n\n📍 Coverage: All UAE Emirates\n📦 Projects: 30+ completed\n👷 Operator: Suhaib (2-min response)\n\nWhat specific IT service do you need?';
         }
         addMessage(response, 'bot');
       }, 500);

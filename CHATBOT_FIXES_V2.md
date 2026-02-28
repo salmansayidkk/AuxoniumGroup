@@ -43,7 +43,7 @@
 - ✅ Other Emirates: 3-5 hours
 
 **Contact:**
-- ✅ Operator: Sayed
+- ✅ Operator: Suhaib
 - ✅ WhatsApp: +971563536545
 
 ---
@@ -384,7 +384,7 @@ const max = Math.round(basePrice * 1.15);
 | **Abu Dhabi** | Not emphasized | Main base, 20 projects |
 | **Location Pricing** | +20% surcharges | Equal everywhere |
 | **Response Time** | Generic | Accurate by emirate |
-| **Operator Name** | Ahmed/generic | Sayed ✅ |
+| **Operator Name** | Ahmed/generic | Suhaib ✅ |
 | **WhatsApp** | Generic | +971563536545 ✅ |
 
 ---
@@ -436,7 +436,7 @@ const max = Math.round(basePrice * 1.15);
 ✅ **Correct project counts (45 total: 20/15/10)**  
 ✅ **No location surcharges (equal pricing)**  
 ✅ **Abu Dhabi as main base (1-2 hour response)**  
-✅ **Operator name: Sayed**  
+✅ **Operator name: Suhaib**  
 ✅ **WhatsApp: +971563536545**  
 ✅ **Professional, accurate responses**  
 

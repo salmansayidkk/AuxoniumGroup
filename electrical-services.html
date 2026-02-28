@@ -48,7 +48,7 @@
     .header {
       position: sticky;
       top: 0;
-      z-index: 1000;
+      z-index: 10000;
       backdrop-filter: blur(12px);
       background: rgba(15, 23, 42, 0.85);
       border-bottom: 1px solid rgba(255, 255, 255, 0.1);
@@ -227,14 +227,17 @@
       position: fixed;
       top: 0;
       right: -100%;
-      width: 80%;
-      max-width: 300px;
+      width: 85%;
+      max-width: 320px;
       height: 100vh;
-      background: linear-gradient(135deg, #003366 0%, #004080 100%);
-      box-shadow: -5px 0 15px rgba(0, 0, 0, 0.3);
-      transition: right 0.3s ease;
+      background: rgba(15, 23, 42, 0.98);
+      backdrop-filter: blur(20px);
+      border-left: 1px solid rgba(255, 255, 255, 0.1);
+      box-shadow: -5px 0 20px rgba(0, 0, 0, 0.5);
+      transition: right 0.3s cubic-bezier(0.4, 0, 0.2, 1);
       z-index: 9999;
       overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
     }
 
     .mobile-menu.active {
@@ -325,7 +328,7 @@
 
 <body>
   <!-- Header -->
-  <nav class="header">
+  <nav class="header" style="position: sticky !important; top: 0 !important; z-index: 10000 !important; backdrop-filter: blur(12px); background: rgba(15, 23, 42, 0.85) !important; border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;">
     <div style="max-width: 1400px; margin: 0 auto; padding: 0 1.5rem;">
       <div class="flex justify-between items-center" style="padding: 1rem 0;">
         <div class="flex items-center">
@@ -993,7 +996,7 @@
           response = '💡 LED Lighting Solutions:\n✨ Services Offered:\n• Indoor/outdoor lighting\n• LED retrofits & upgrades\n• Emergency lighting systems\n• Smart lighting controls\n• Decorative & architectural\n\n🏢 Applications:\n• Commercial offices\n• Retail spaces\n• Residential villas\n• Industrial facilities\n\n📊 Portfolio:\n• 100+ lighting projects\n• 20+ in Abu Dhabi (main base)\n• Equal pricing across UAE\n\nTell us the area and type of lighting needed!';
         }
         else if (lowerMsg.includes('emergency') || lowerMsg.includes('fault') || lowerMsg.includes('outage')) {
-          response = '🚨 24/7 Electrical Emergency Service:\n⚡ FAST RESPONSE TIMES:\n• Abu Dhabi: 1-2 hours\n• Dubai/Sharjah: 2-3 hours\n• Other Emirates: 3-5 hours\n\n🔌 Emergency Services:\n• Power outages\n• Short circuits\n• Exposed wiring\n• Tripped breakers\n• Electrical faults\n\n📞 Available 24/7\n📱 Contact Sayed: +971563536545\n\nPlease share your location and callback number for immediate dispatch!';
+          response = '🚨 24/7 Electrical Emergency Service:\n⚡ FAST RESPONSE TIMES:\n• Abu Dhabi: 1-2 hours\n• Dubai/Sharjah: 2-3 hours\n• Other Emirates: 3-5 hours\n\n🔌 Emergency Services:\n• Power outages\n• Short circuits\n• Exposed wiring\n• Tripped breakers\n• Electrical faults\n\n📞 Available 24/7\n📱 Contact Suhaib: +971563536545\n\nPlease share your location and callback number for immediate dispatch!';
         }
         else if (lowerMsg.includes('commercial') || lowerMsg.includes('office') || lowerMsg.includes('warehouse')) {
           response = '🏢 Commercial Electrical Solutions:\n📋 Comprehensive Services:\n• Power distribution systems\n• Backup power installations\n• Load management\n• Energy efficiency\n• Building automation\n\n🏭 Facility Types:\n• Office towers\n• Retail complexes\n• Warehouses\n• Industrial plants\n\n📊 Track Record:\n• 15+ commercial projects\n• 20+ in Abu Dhabi\n• 24/7 maintenance support\n\nDescribe your facility and electrical scope needed!';
@@ -1008,7 +1011,7 @@
           response = '💰 Electrical Service Pricing:\n\n⚡ Competitive UAE Rates:\n• Base Call-out: AED 300\n• Per Square Meter: AED 25\n• Emergency Fee: AED 150\n• LED Lighting: From AED 150/fixture\n• Panel Upgrades: From AED 500\n\n✨ EQUAL PRICING:\nNo location surcharges across UAE!\n\n📝 Please share:\n1. Service type needed\n2. Project size/location\n3. Timeline requirements\n\nOr click "Request Quote" above for detailed pricing!';
         }
         else {
-          response = '⚡ Auxonium Electrical Specialists:\n\nWe provide comprehensive electrical services:\n\n🔌 Wiring & Panel Upgrades\n💡 LED Lighting Solutions\n🚨 24/7 Emergency Service\n🏢 Commercial Electrical\n🏠 Residential Electrical\n✅ Compliance & Safety\n\n📍 Coverage: All UAE Emirates\n📦 Projects: 20+ in Abu Dhabi\n👷 Operator: Sayed (2-min response)\n\nWhat specific electrical service do you need?';
+          response = '⚡ Auxonium Electrical Specialists:\n\nWe provide comprehensive electrical services:\n\n🔌 Wiring & Panel Upgrades\n💡 LED Lighting Solutions\n🚨 24/7 Emergency Service\n🏢 Commercial Electrical\n🏠 Residential Electrical\n✅ Compliance & Safety\n\n📍 Coverage: All UAE Emirates\n📦 Projects: 20+ in Abu Dhabi\n👷 Operator: Suhaib (2-min response)\n\nWhat specific electrical service do you need?';
         }
         addMessage(response, 'bot');
       }, 500);

@@ -18,14 +18,14 @@
 ### **2. ✅ Live Chat Operator Name Changed**
 
 **Before:** Ahmed (avatar: A)  
-**After:** Sayed (avatar: S)
+**After:** Suhaib (avatar: S)
 
 **File Updated:**
 - `advanced-features.js` - LiveChatStatus class
 
 **What You'll See:**
 ```
-Sayed is online
+Suhaib is online
 ⚡ Usually responds in 2 min
 [Chat Now button]
 ```
@@ -165,7 +165,7 @@ Sayed is online
 
 ### **Test Live Chat:**
 1. Scroll to "Need Immediate Help?" section
-2. Should see: **"Sayed is online"**
+2. Should see: **"Suhaib is online"**
 3. Avatar should show: **S**
 
 ### **Test Service Map:**
@@ -184,7 +184,7 @@ Sayed is online
 1. **advanced-features.js**
    - Updated pricing base rates
    - Updated location multipliers
-   - Changed operator name to "Sayed"
+   - Changed operator name to "Suhaib"
    - Increased complexity multipliers
 
 2. **service-area-map.js**
@@ -199,7 +199,7 @@ Sayed is online
 
 4. **demo-new-features.html**
    - Updated descriptions
-   - Mentioned "Sayed" by name
+   - Mentioned "Suhaib" by name
 
 ---
 
@@ -209,7 +209,7 @@ Sayed is online
 
 ### **What You'll Notice:**
 ✅ More accurate pricing for Abu Dhabi, Dubai, Sharjah  
-✅ "Sayed" shown as live chat operator  
+✅ "Suhaib" shown as live chat operator  
 ✅ 45 projects shown for top 3 emirates  
 ✅ Faster response times for Dubai & Sharjah (1-2 hours)  
 ✅ Clearer "Get Instant Quote" title  

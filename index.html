@@ -462,15 +462,17 @@
       position: fixed;
       top: 0;
       right: -100%;
-      width: 80%;
-      max-width: 300px;
+      width: 85%;
+      max-width: 320px;
       height: 100vh;
       background: rgba(15, 23, 42, 0.98);
+      backdrop-filter: blur(20px);
       border-left: 1px solid rgba(255, 255, 255, 0.1);
-      box-shadow: -5px 0 15px rgba(0, 0, 0, 0.3);
-      transition: right 0.3s ease;
+      box-shadow: -5px 0 20px rgba(0, 0, 0, 0.5);
+      transition: right 0.3s cubic-bezier(0.4, 0, 0.2, 1);
       z-index: 9999;
       overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
     }
 
     .mobile-menu.active {
@@ -1220,7 +1222,7 @@
   <!-- Testimonials Section -->
   <section class="section">
     <div class="max-w-7xl mx-auto px-4">
-      <h2 class="section-title">What Our Clients Say</h2>
+      <h2 class="section-title">What Our Clients Need Immediate Help?</h2>
       <p class="section-subtitle">Trusted by businesses and residents across all Emirates</p>
 
       <div class="grid md:grid-cols-3 gap-6">
