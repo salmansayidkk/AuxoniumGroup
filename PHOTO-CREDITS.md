@@ -1,0 +1,53 @@
+# Photo credits
+
+All photographs in `public/photos/` are from [Pexels](https://www.pexels.com) under the [Pexels License](https://www.pexels.com/license/): free for commercial use, no attribution required. They were downloaded from the Pexels CDN, centre-cropped (16:9 for headers, 4:3 for cards) and re-encoded as WebP. Attribution is kept here as good practice.
+
+Before replacing a photo, keep the same file names and sizes (`-1800`/`-900` for headers, `-800`/`-480` for cards), or update the maps at the top of `build/render.js`. Real photos of Auxonium jobs should replace the stock ones over time, starting with the project sheets.
+
+| File key | Used for | Source |
+|---|---|---|
+| `ac-hero` | Trade header | https://www.pexels.com/photo/5463575/ |
+| `ac-install` | Card | https://www.pexels.com/photo/5463581/ |
+| `ac-maint` | Card | https://www.pexels.com/photo/6471912/ |
+| `ac-emergency` | Card | https://www.pexels.com/photo/5463583/ |
+| `ac-duct` | Card | https://www.pexels.com/photo/11538226/ |
+| `ac-commercial` | Card | https://www.pexels.com/photo/16145690/ |
+| `ac-residential` | Card | https://www.pexels.com/photo/41253532/ |
+| `el-hero` | Trade header | https://www.pexels.com/photo/257736/ |
+| `el-wiring` | Card | https://www.pexels.com/photo/27928762/ |
+| `el-lighting` | Card | https://www.pexels.com/photo/37184393/ |
+| `el-emergency` | Card | https://www.pexels.com/photo/10871737/ |
+| `el-commercial` | Card | https://www.pexels.com/photo/17842834/ |
+| `el-residential` | Card | https://www.pexels.com/photo/5691589/ |
+| `el-compliance` | Card | https://www.pexels.com/photo/14319099/ |
+| `fo-hero` | Trade header | https://www.pexels.com/photo/33342702/ |
+| `fo-design` | Card | https://www.pexels.com/photo/5292194/ |
+| `fo-gypsum` | Card | https://www.pexels.com/photo/6474129/ |
+| `fo-glass` | Card | https://www.pexels.com/photo/6794926/ |
+| `fo-floor` | Card | https://www.pexels.com/photo/4263067/ |
+| `fo-paint` | Card | https://www.pexels.com/photo/5493653/ |
+| `fo-mep` | Card | https://www.pexels.com/photo/28806925/ |
+| `it-hero` | Trade header | https://www.pexels.com/photo/1170412/ |
+| `it-office` | Card | https://www.pexels.com/photo/36631703/ |
+| `it-network` | Card | https://www.pexels.com/photo/5354506/ |
+| `it-servers` | Card | https://www.pexels.com/photo/4508751/ |
+| `it-backup` | Card | https://www.pexels.com/photo/5951759/ |
+| `it-hardware` | Card | https://www.pexels.com/photo/3825581/ |
+| `it-email` | Card | https://www.pexels.com/photo/7821764/ |
+| `it-m365` | Card | https://www.pexels.com/photo/15399855/ |
+| `it-azure` | Card | https://www.pexels.com/photo/37730211/ |
+| `it-aws` | Card | https://www.pexels.com/photo/37730212/ |
+| `it-hybrid` | Card | https://www.pexels.com/photo/6466143/ |
+| `it-cost` | Card | https://www.pexels.com/photo/3861957/ |
+| `it-n8n` | Card | https://www.pexels.com/photo/34804005/ |
+| `it-marketing` | Card | https://www.pexels.com/photo/7710049/ |
+| `it-security` | Card | https://www.pexels.com/photo/5380792/ |
+| `it-soc` | Card | https://www.pexels.com/photo/30692441/ |
+| `it-cctv` | Card | https://www.pexels.com/photo/37591155/ |
+| `it-access` | Card | https://www.pexels.com/photo/37538043/ |
+| `it-amc` | Card | https://www.pexels.com/photo/6754846/ |
+| `it-remote` | Card | https://www.pexels.com/photo/7709095/ |
+| `pj-office` | Card | https://www.pexels.com/photo/36631700/ |
+| `pj-ac` | Card | https://www.pexels.com/photo/30210086/ |
+| `pj-elec` | Card | https://www.pexels.com/photo/17842832/ |
+| `pj-cloud` | Card | https://www.pexels.com/photo/5480781/ |

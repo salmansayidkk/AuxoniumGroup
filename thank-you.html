@@ -1,37 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thank You - Auxonium</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        body {
-            background: #0f172a;
-            color: #f1f5f9;
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-        }
-    </style>
+<!-- @head {"title":"Request received | Auxonium","description":"Thank you. Your request reached Auxonium and we will reply within 2 hours during business hours.","path":"/thank-you.html","noindex":true} -->
+<script type="module" src="/src/main.js"></script>
 </head>
 <body>
-    <div class="min-h-screen flex items-center justify-center px-4">
-        <div class="max-w-md w-full text-center">
-            <div class="bg-white/5 border border-white/10 rounded-2xl p-8">
-                <div class="text-6xl mb-6">✅</div>
-                <h1 class="text-3xl font-bold mb-4 text-white">Thank You!</h1>
-                <p class="text-slate-300 mb-6">
-                    Your message has been received successfully. We'll get back to you within 2 hours during business hours.
-                </p>
-                <div class="space-y-3">
-                    <a href="index.html" class="block w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg transition-colors">
-                        Return to Home
-                    </a>
-                    <a href="https://api.whatsapp.com/send?phone=971563536545" target="_blank" rel="noopener" class="block w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-6 rounded-lg transition-colors">
-                        Chat on WhatsApp
-                    </a>
-                </div>
-            </div>
-        </div>
+<!-- @header -->
+<main id="main">
+  <section class="plain grid-seams">
+    <div class="wrap">
+      <h1>Request received</h1>
+      <p>Thank you. Your details reached us at info@auxonium.com and we will reply within 2 hours during business hours. If it is urgent, WhatsApp us and mention your request.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="https://wa.me/971563536545?text=Hi%20Auxonium%2C%20I%20just%20sent%20a%20request%20on%20your%20website." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="cta.whatsapp">WhatsApp us</span></a>
+        <a class="btn btn--line" href="/"><span>Back to home</span></a>
+      </div>
     </div>
+  </section>
+</main>
+<!-- @footer -->
 </body>
 </html>

@@ -1,0 +1,627 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T07:36:28.420Z",
+  "title": "Design System: Auxonium",
+  "extensions": {
+    "colorMeta": {
+      "ivory": {
+        "role": "neutral",
+        "displayName": "Ivory Lacquer",
+        "canonical": "#f2eee6",
+        "tonalRamp": [
+          "#0c0b09",
+          "#272521",
+          "#44423d",
+          "#64615b",
+          "#85827b",
+          "#a7a59f",
+          "#cbc9c4",
+          "#f0eeeb"
+        ]
+      },
+      "ivory-deep": {
+        "role": "neutral",
+        "displayName": "Recessed Ivory",
+        "canonical": "#e7e1d5",
+        "tonalRamp": [
+          "#0d0b08",
+          "#27251f",
+          "#45423a",
+          "#656157",
+          "#878278",
+          "#a9a59c",
+          "#ccc9c2",
+          "#f1eee9"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Specimen Paper",
+        "canonical": "#fbf9f5",
+        "tonalRamp": [
+          "#0c0b0a",
+          "#262523",
+          "#43423f",
+          "#63615e",
+          "#84827f",
+          "#a6a5a2",
+          "#cac9c7",
+          "#efeeec"
+        ]
+      },
+      "seam": {
+        "role": "neutral",
+        "displayName": "Seam",
+        "canonical": "#d8d1c3",
+        "tonalRamp": [
+          "#0d0b07",
+          "#28251e",
+          "#464139",
+          "#666155",
+          "#888276",
+          "#aaa49a",
+          "#cdc9c0",
+          "#f1eee8"
+        ]
+      },
+      "seam-strong": {
+        "role": "neutral",
+        "displayName": "Strong Seam",
+        "canonical": "#bdb4a3",
+        "tonalRamp": [
+          "#0e0b06",
+          "#29241c",
+          "#474136",
+          "#686052",
+          "#898173",
+          "#aba497",
+          "#cec8be",
+          "#f2eee6"
+        ]
+      },
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "#232427",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242527",
+          "#414244",
+          "#606164",
+          "#818286",
+          "#a4a5a8",
+          "#c8c9cb",
+          "#eeeef0"
+        ]
+      },
+      "graphite-2": {
+        "role": "neutral",
+        "displayName": "Graphite 2",
+        "canonical": "#4a4b50",
+        "tonalRamp": [
+          "#0b0b0d",
+          "#242528",
+          "#414245",
+          "#606166",
+          "#818287",
+          "#a4a5a9",
+          "#c8c9cc",
+          "#eeeef1"
+        ]
+      },
+      "graphite-3": {
+        "role": "neutral",
+        "displayName": "Graphite 3",
+        "canonical": "#6b6b6f",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#252527",
+          "#424244",
+          "#616164",
+          "#828286",
+          "#a5a5a8",
+          "#c9c9cb",
+          "#eeeef0"
+        ]
+      },
+      "alu": {
+        "role": "neutral",
+        "displayName": "Aluminium",
+        "canonical": "#b9bbbe",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242526",
+          "#414244",
+          "#606164",
+          "#818285",
+          "#a4a5a7",
+          "#c8c9cb",
+          "#edeef0"
+        ]
+      },
+      "alu-dark": {
+        "role": "neutral",
+        "displayName": "Dark Aluminium",
+        "canonical": "#8d9095",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#242528",
+          "#404245",
+          "#5f6166",
+          "#808287",
+          "#a3a5a9",
+          "#c7c9cc",
+          "#edeef1"
+        ]
+      },
+      "copper": {
+        "role": "secondary",
+        "displayName": "Copper",
+        "canonical": "#b87333",
+        "tonalRamp": [
+          "#1a0400",
+          "#3d1a00",
+          "#633400",
+          "#8d5010",
+          "#b17239",
+          "#cf986a",
+          "#ecbf9a",
+          "#ffe7cb"
+        ]
+      },
+      "copper-ink": {
+        "role": "secondary",
+        "displayName": "Copper Ink",
+        "canonical": "#8a4f1f",
+        "tonalRamp": [
+          "#190500",
+          "#3b1c02",
+          "#603614",
+          "#885228",
+          "#ad7349",
+          "#cb9976",
+          "#e9c0a3",
+          "#ffe7d2"
+        ]
+      },
+      "burgundy": {
+        "role": "primary",
+        "displayName": "Auxonium Burgundy",
+        "canonical": "#690924",
+        "tonalRamp": [
+          "#1d0105",
+          "#43111a",
+          "#6c2833",
+          "#97414e",
+          "#bd636e",
+          "#db8b94",
+          "#f7b5bb",
+          "#ffdfe3"
+        ]
+      },
+      "burgundy-press": {
+        "role": "primary",
+        "displayName": "Pressed Burgundy",
+        "canonical": "#4e061a",
+        "tonalRamp": [
+          "#1a0306",
+          "#3e161d",
+          "#652f37",
+          "#8e4953",
+          "#b36a73",
+          "#d19198",
+          "#efb9be",
+          "#ffe2e6"
+        ]
+      },
+      "burgundy-tint": {
+        "role": "primary",
+        "displayName": "Burgundy Tint",
+        "canonical": "#f1e4e6",
+        "tonalRamp": [
+          "#0e0a0b",
+          "#292324",
+          "#484041",
+          "#685e60",
+          "#8a7f81",
+          "#aca2a4",
+          "#cfc7c8",
+          "#f3edee"
+        ]
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "Night",
+        "canonical": "#1a1b1e",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242527",
+          "#414244",
+          "#606164",
+          "#818286",
+          "#a4a5a8",
+          "#c8c9cb",
+          "#eeeef0"
+        ]
+      },
+      "night-2": {
+        "role": "neutral",
+        "displayName": "Night 2",
+        "canonical": "#2a2b2f",
+        "tonalRamp": [
+          "#0b0b0d",
+          "#242527",
+          "#414245",
+          "#606165",
+          "#818286",
+          "#a4a5a9",
+          "#c8c9cc",
+          "#eeeef1"
+        ]
+      },
+      "night-ink": {
+        "role": "neutral",
+        "displayName": "Night Ink",
+        "canonical": "#e9e5dd",
+        "tonalRamp": [
+          "#0c0b09",
+          "#272521",
+          "#44423d",
+          "#64615a",
+          "#85827b",
+          "#a8a59f",
+          "#cbc9c4",
+          "#f0eeeb"
+        ]
+      },
+      "night-ink-2": {
+        "role": "neutral",
+        "displayName": "Night Ink 2",
+        "canonical": "#b4afa6",
+        "tonalRamp": [
+          "#0c0b08",
+          "#272520",
+          "#45423c",
+          "#656159",
+          "#86827a",
+          "#a8a49e",
+          "#ccc9c3",
+          "#f0eeea"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page h1 only; home hero capped at 16ch, service heroes at 14ch."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section h2."
+      },
+      "headline-sm": {
+        "displayName": "Headline small",
+        "purpose": "Service group heads, project sheet titles, prices and the estimate readout."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "h3 on plates, service items, panels and pricing rows."
+      },
+      "title-sm": {
+        "displayName": "Title small",
+        "purpose": "h4, spec-table rows, contact values."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Section intros in graphite-2, 58-62ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text, about 60ch, text-wrap: pretty."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Plate descriptions, notes, hero facts, form footnotes."
+      },
+      "label-code": {
+        "displayName": "Spec code",
+        "purpose": "Uppercase AX codes that label a trade, service, standard, package or sheet."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "All buttons and arrow links."
+      },
+      "arabic": {
+        "displayName": "Arabic",
+        "purpose": "Replaces display and body faces under lang=ar with letter-spacing 0."
+      }
+    },
+    "shadows": [
+      {
+        "name": "plate",
+        "value": "0 1px 1px rgba(35,36,39,.06), 0 6px 18px -8px rgba(35,36,39,.22)",
+        "purpose": "Resting objects: photo wells, photo labels, panels."
+      },
+      {
+        "name": "lift",
+        "value": "0 2px 2px rgba(35,36,39,.07), 0 18px 40px -16px rgba(35,36,39,.35)",
+        "purpose": "Floating objects: dropdown, trade-band caption plates, dock panel."
+      },
+      {
+        "name": "sheet-on-night",
+        "value": "0 30px 60px -30px rgba(0,0,0,.6)",
+        "purpose": "Project sheets on the night field only."
+      },
+      {
+        "name": "burgundy-glow",
+        "value": "0 1px 0 rgba(255,255,255,.12) inset, 0 8px 20px -10px rgba(105,9,36,.7)",
+        "purpose": "Primary buttons only."
+      },
+      {
+        "name": "dock-glow",
+        "value": "0 16px 34px -14px rgba(105,9,36,.8)",
+        "purpose": "WhatsApp dock pill only."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 2px solid #690924; outline-offset: 3px",
+        "purpose": "Global :focus-visible."
+      },
+      {
+        "name": "field-focus",
+        "value": "0 0 0 3px rgba(105,9,36,.18)",
+        "purpose": "Input, select and textarea focus, with a graphite border."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "All CSS transitions; GSAP uses expo.out."
+      },
+      {
+        "name": "dur-1",
+        "value": "140ms",
+        "purpose": "Button and field state changes."
+      },
+      {
+        "name": "dur-2",
+        "value": "260ms",
+        "purpose": "Hovers, dropdowns, panels, photo label fill."
+      },
+      {
+        "name": "dur-3",
+        "value": "520ms",
+        "purpose": "Mobile menu clip-path wipe, plate image zoom."
+      },
+      {
+        "name": "hero-entrance",
+        "value": "from y:22 opacity:0 blur(6px), 0.9s expo.out, stagger 0.07s",
+        "purpose": "One authored entrance for hero copy children."
+      },
+      {
+        "name": "mosaic-entrance",
+        "value": "from y:30 opacity:0 scale:.985, 1.2s expo.out, delay 0.15s",
+        "purpose": "Hero mosaic tiles rise 28px, staggered 0.08s, just after the copy (transform only)."
+      },
+      {
+        "name": "mosaic-scrub",
+        "value": "to yPercent:8 scale:.97, scrubbed across the hero",
+        "purpose": "Hero mosaic drifts 4% upward while the copy stays put."
+      },
+      {
+        "name": "batch-reveal",
+        "value": "from y:24 opacity:0, 0.8s expo.out, stagger 0.06s, once, start top 92%",
+        "purpose": "[data-reveal] elements below the fold at load only."
+      },
+      {
+        "name": "canvas-fade",
+        "value": "opacity 700ms ease-out",
+        "purpose": "WebGL canvas fades in over the static poster."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "GSAP not loaded, smooth scroll off, CSS transitions and animations 1ms",
+        "purpose": "prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "brand-sub",
+        "value": "420px"
+      },
+      {
+        "name": "form-2col",
+        "value": "560px"
+      },
+      {
+        "name": "strip-2col",
+        "value": "700px"
+      },
+      {
+        "name": "tables",
+        "value": "800px"
+      },
+      {
+        "name": "tile-96 / hero split / mosaic stagger",
+        "value": "900px"
+      },
+      {
+        "name": "tools-contact",
+        "value": "1000px"
+      },
+      {
+        "name": "desktop-nav",
+        "value": "1080px"
+      },
+      {
+        "name": "strip-4col",
+        "value": "1100px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Burgundy WhatsApp and primary actions.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" aria-hidden=\"true\"><path d=\"M4 20l1.3-3.9A8 8 0 1 1 8 19z\"/></svg><span>WhatsApp us</span></a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:0 24px;font-family:var(--font-display, Archivo, sans-serif);font-weight:700;font-size:1rem;letter-spacing:-0.005em;text-decoration:none;border-radius:3px;border:1px solid transparent;cursor:pointer;transition:background-color 140ms cubic-bezier(.16,1,.3,1),color 140ms cubic-bezier(.16,1,.3,1),transform 140ms cubic-bezier(.16,1,.3,1)}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:2px solid #690924;outline-offset:3px}.ds-btn-primary{background:#690924;color:#fbf9f5;box-shadow:0 1px 0 rgba(255,255,255,.12) inset,0 8px 20px -10px rgba(105,9,36,.7)}.ds-btn-primary:hover{background:#4e061a}"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "Graphite outline for secondary actions.",
+      "html": "<a class=\"ds-btn-line\" href=\"#\">Request a quote</a>",
+      "css": ".ds-btn-line{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;font-family:Archivo,sans-serif;font-weight:700;font-size:1rem;text-decoration:none;border-radius:3px;border:1px solid #232427;color:#232427;background:transparent;transition:background-color 140ms cubic-bezier(.16,1,.3,1),color 140ms cubic-bezier(.16,1,.3,1)}.ds-btn-line:hover{background:#232427;color:#fbf9f5}.ds-btn-line:active{transform:translateY(1px)}.ds-btn-line:focus-visible{outline:2px solid #690924;outline-offset:3px}"
+    },
+    {
+      "name": "Hero Mosaic",
+      "kind": "signature",
+      "refersTo": "mosaic-label",
+      "description": "Four labelled trade photos in a staggered 2 x 2 grid; each tile links to its service. Hover or focus fills the label burgundy.",
+      "html": "<ul class=\"ds-mosaic\"><li><a href=\"#\"><span class=\"ds-mosaic-label\"><span class=\"ds-code\">AX-IT</span><strong>IT Solutions</strong></span></a></li><li><a href=\"#\"><span class=\"ds-mosaic-label\"><span class=\"ds-code\">AX-AC</span><strong>AC Mechanics</strong></span></a></li></ul>",
+      "css": ".ds-mosaic{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:16px}.ds-mosaic li:nth-child(even){translate:0 48px}.ds-mosaic a{position:relative;display:block;aspect-ratio:1;border:1px solid rgba(35,36,39,.18);border-radius:4px;background:#e7e1d5;box-shadow:0 1px 1px rgba(35,36,39,.06),0 6px 18px -8px rgba(35,36,39,.22)}.ds-mosaic-label{position:absolute;left:12px;bottom:12px;display:grid;gap:1px;padding:8px 12px 9px;background:#fbf9f5;border:1px solid rgba(35,36,39,.18);border-radius:2px;color:#232427}.ds-mosaic-label strong{font-family:Archivo,sans-serif;font-weight:700}.ds-mosaic a:hover .ds-mosaic-label{background:#690924;border-color:#690924;color:#fbf9f5}"
+    },
+    {
+      "name": "Trade Plate",
+      "kind": "card",
+      "refersTo": "trade-plate",
+      "description": "One of four identical trade plates on a single rail.",
+      "html": "<a class=\"ds-plate\" href=\"#\"><div class=\"ds-plate-head\"><span class=\"ds-code ds-copper\">AX-AC</span><span class=\"ds-code\">Copper refrigerant line</span></div><div class=\"ds-plate-img\"></div><h3>AC Mechanics</h3><ul><li>Split, ducted and VRF</li><li>Maintenance plans</li></ul><span class=\"ds-arrow\">View the service <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></span></a>",
+      "css": ".ds-plate{display:grid;gap:16px;max-width:300px;padding:24px 24px 32px;background:#fbf9f5;color:#232427;text-decoration:none;border:1px solid #bdb4a3;border-radius:4px;transition:background-color 260ms cubic-bezier(.16,1,.3,1)}.ds-plate:hover{background:#fff}.ds-plate:focus-visible{outline:2px solid #690924;outline-offset:3px}.ds-plate-head{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #d8d1c3;padding-bottom:12px}.ds-code{font-family:Archivo,sans-serif;font-weight:600;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#4a4b50}.ds-copper{color:#8a4f1f}.ds-plate-img{aspect-ratio:4/3;margin-inline:-24px;background:#e7e1d5;border-block:1px solid #d8d1c3}.ds-plate h3{margin:0;font-family:Archivo,sans-serif;font-weight:700;font-size:1.6rem;letter-spacing:-0.015em}.ds-plate ul{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:.84rem}.ds-plate li{display:grid;grid-template-columns:14px 1fr;gap:8px;align-items:baseline}.ds-plate li::before{content:'';width:10px;height:1px;background:#b87333;translate:0 -3px}.ds-arrow{display:inline-flex;align-items:center;gap:8px;font-family:Archivo,sans-serif;font-weight:700}.ds-arrow svg{transition:transform 260ms cubic-bezier(.16,1,.3,1)}.ds-plate:hover .ds-arrow{color:#690924}.ds-plate:hover .ds-arrow svg{transform:translateX(3px)}"
+    },
+    {
+      "name": "Project Sheet",
+      "kind": "card",
+      "refersTo": "sheet-card",
+      "description": "A real project as a drawing sheet with a title block, on the night field.",
+      "html": "<div class=\"ds-night\"><article class=\"ds-sheet\"><div class=\"ds-sheet-body\"><h3>120 TR VRF central AC</h3><p>Eight-floor commercial building.</p></div><div class=\"ds-titleblock\"><div><span>Sheet</span><strong>AX-P02</strong></div><div><span>Location</span><strong>Al Ain</strong></div><div><span>Trade</span><strong>AC</strong></div></div></article></div>",
+      "css": ".ds-night{background:#1a1b1e;padding:32px}.ds-sheet{max-width:420px;background:#fbf9f5;color:#232427;border-radius:3px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6);overflow:hidden}.ds-sheet-body{padding:32px 32px 24px;display:grid;gap:16px}.ds-sheet h3{margin:0;font-family:Archivo,sans-serif;font-weight:800;font-size:2rem;letter-spacing:-0.025em;line-height:1.05}.ds-sheet p{margin:0;color:#4a4b50}.ds-titleblock{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #bdb4a3;font-size:.78rem}.ds-titleblock div{padding:12px 16px;border-inline-start:1px solid #d8d1c3}.ds-titleblock div:first-child{border-inline-start:0}.ds-titleblock span{display:block;font-family:Archivo,sans-serif;font-weight:600;font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:#6b6b6f}.ds-titleblock strong{font-family:Archivo,sans-serif;font-weight:700;font-variant-numeric:tabular-nums}"
+    },
+    {
+      "name": "Ruled Spec Table",
+      "kind": "custom",
+      "refersTo": "spec-table",
+      "description": "Standards, pricing and service lists: 2px graphite head, 1px seam rows.",
+      "html": "<div class=\"ds-spec\"><div class=\"ds-spec-row\"><span class=\"ds-code\">AX-S1</span><h3>Certified professionals</h3><p>Technicians trained for the trade they work in.</p></div><div class=\"ds-spec-row\"><span class=\"ds-code\">AX-S3</span><h3>Rapid response</h3><p>Coverage in every Emirate.</p></div></div>",
+      "css": ".ds-spec{border-top:2px solid #232427;background:#f2eee6}.ds-spec-row{display:grid;grid-template-columns:120px minmax(180px,1fr) 2fr;gap:8px 32px;align-items:baseline;padding:24px 0;border-bottom:1px solid #bdb4a3}.ds-spec-row h3{margin:0;font-family:Archivo,sans-serif;font-weight:700;font-size:1.25rem;letter-spacing:-0.01em}.ds-spec-row p{margin:0;color:#4a4b50}.ds-code{font-family:Archivo,sans-serif;font-weight:600;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#4a4b50}"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "White field, hairline border, burgundy focus ring and error state.",
+      "html": "<div class=\"ds-field\"><label for=\"ds-n\">Name</label><input id=\"ds-n\" class=\"ds-input\" placeholder=\"Your name\"><label for=\"ds-p\">Phone</label><input id=\"ds-p\" class=\"ds-input\" aria-invalid=\"true\" value=\"05\"><span class=\"ds-error\">Enter a full UAE number.</span></div>",
+      "css": ".ds-field{display:grid;gap:6px;max-width:360px}.ds-field label{font-family:Archivo,sans-serif;font-weight:600;font-size:.86rem}.ds-input{width:100%;min-height:50px;padding:12px 14px;background:#fff;color:#232427;border:1px solid #bdb4a3;border-radius:2px;font:inherit;transition:border-color 140ms cubic-bezier(.16,1,.3,1),box-shadow 140ms cubic-bezier(.16,1,.3,1)}.ds-input::placeholder{color:#6b6b6f}.ds-input:hover{border-color:#8d9095}.ds-input:focus{outline:none;border-color:#232427;box-shadow:0 0 0 3px rgba(105,9,36,.18)}.ds-input[aria-invalid=true]{border-color:#690924;background:#f1e4e6}.ds-error{font-size:.82rem;color:#690924;font-weight:600}"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Sticky translucent ivory header with burgundy current-page underline.",
+      "html": "<header class=\"ds-header\"><strong class=\"ds-brand\">Auxonium<span>General Contracting</span></strong><nav><a class=\"ds-nav\" href=\"#\">Services</a><a class=\"ds-nav\" href=\"#\" aria-current=\"page\">Projects</a><a class=\"ds-nav\" href=\"#\">Pricing</a></nav><a class=\"ds-wa\" href=\"#\">WhatsApp us</a></header>",
+      "css": ".ds-header{display:flex;align-items:center;gap:24px;min-height:72px;padding:0 24px;background:rgba(242,238,230,.92);backdrop-filter:blur(10px);border-bottom:1px solid #d8d1c3}.ds-brand{margin-inline-end:auto;font-family:Archivo,sans-serif;font-weight:800;font-size:1.2rem;letter-spacing:-0.02em;line-height:1}.ds-brand span{display:block;font-weight:600;font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:#6b6b6f;margin-top:3px}.ds-header nav{display:flex;gap:4px}.ds-nav{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font-family:Archivo,sans-serif;font-weight:600;font-size:.95rem;color:#232427;text-decoration:none}.ds-nav:hover{color:#690924}.ds-nav:focus-visible,.ds-wa:focus-visible{outline:2px solid #690924;outline-offset:3px}.ds-nav[aria-current=page]{color:#690924;box-shadow:inset 0 -2px 0 #690924}.ds-wa{display:inline-flex;align-items:center;min-height:42px;padding:0 16px;background:#690924;color:#fbf9f5;border-radius:3px;font-family:Archivo,sans-serif;font-weight:700;font-size:.84rem;text-decoration:none}.ds-wa:hover{background:#4e061a}"
+    },
+    {
+      "name": "Spec Code Tag",
+      "kind": "chip",
+      "refersTo": "tag",
+      "description": "Burgundy tag for the featured package; spec codes are plain uppercase text.",
+      "html": "<span class=\"ds-tag\">Featured</span>",
+      "css": ".ds-tag{display:inline-flex;align-items:center;min-height:24px;padding:0 8px;border-radius:2px;background:#690924;color:#fbf9f5;font-family:Archivo,sans-serif;font-weight:700;font-size:.66rem;letter-spacing:.08em;text-transform:uppercase}"
+    },
+    {
+      "name": "WhatsApp Dock",
+      "kind": "button",
+      "refersTo": "dock-button",
+      "description": "Desktop floating pill; the only round shape in the system.",
+      "html": "<button class=\"ds-dock\" type=\"button\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" aria-hidden=\"true\"><path d=\"M4 20l1.3-3.9A8 8 0 1 1 8 19z\"/></svg><span>Chat on WhatsApp</span></button>",
+      "css": ".ds-dock{display:inline-flex;align-items:center;gap:12px;min-height:56px;padding:0 24px 0 16px;border-radius:999px;border:0;cursor:pointer;background:#690924;color:#fbf9f5;font-family:Archivo,sans-serif;font-weight:700;font-size:1rem;box-shadow:0 16px 34px -14px rgba(105,9,36,.8)}.ds-dock:hover{background:#4e061a}.ds-dock:focus-visible{outline:2px solid #690924;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Specification Board",
+    "overview": "Auxonium's four trades are presented like a contractor's specification board: an ivory lacquer ground on a visible ceiling-tile module grid with hairline seams, content set on raised paper plates, and a spec code on each service, standard, package and project (AX-AC, AX-IT-P2, AX-S3), the way a material sample carries its catalogue number. The work itself is shown in real photographs: the home hero is a staggered mosaic of the four trades, each tile labelled with its code like a pinned sample. Projects are shown as drawing sheets with a title block, and the footer is the drawing's title block. (A three.js specimen board was used here earlier and has been retired; it is archived in `legacy/3d-board/`.)\n\nThe tone is precise, calm and material. Density is moderate: ruled tables and ruled lists carry most information, not cards in grids. Graphite ink on ivory does almost all the work. Copper is the material accent, used for hairline bullets, dots and spec codes. Burgundy, the shared shopauxonium.com brand colour, is the colour of action and selection: the WhatsApp button, the hovered hero tile label, the current nav item, the focus ring, the closing band. The site rejects the contractor default of one full-bleed stock hero photo with text laid over it above a row of four icon cards. Instead, the hero sets the copy beside four labelled trade photos, and photography throughout is documentary evidence of each service (see Photography).\n",
+    "keyCharacteristics": [
+      "Ivory ground, paper plates, graphite ink; no gradients. The home hero is a labelled four-trade photo mosaic, never one photo with text over it.",
+      "A 600 mm ceiling-tile module drawn at 96px (desktop) and 64px (phone) sets section rhythm and the seam grid.",
+      "Spec codes on every trade, service, standard, package and project sheet.",
+      "Ruled hairlines (1px seams, 2px graphite heads) instead of boxes and cards.",
+      "Burgundy for action and the one active selection; copper for material detail.",
+      "One authored entrance, then quiet reveals."
+    ],
+    "rules": [
+      {
+        "name": "The Action Colour Rule",
+        "body": "Burgundy means \"act here\" or \"this one is selected\". It is never decoration, never a section background except the closing band, and never a second accent beside copper.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Burgundy Label Rule",
+        "body": "In the hero mosaic only the hovered or focused tile's label turns burgundy; resting labels stay paper."
+      },
+      {
+        "name": "The Copper Is Material Rule",
+        "body": "Copper marks material and specification detail. As text, use copper-ink, never copper.",
+        "section": "colors"
+      },
+      {
+        "name": "The Code Belongs To A Thing Rule",
+        "body": "A spec code always labels a specific trade, service, standard, package or sheet, set beside or inside it. It is never a free-floating label above a section heading.",
+        "section": "typography"
+      },
+      {
+        "name": "The Numbers Are Tabular Rule",
+        "body": "Prices, counts, dates, phone numbers and sheet codes use tabular figures (.num or font-variant-numeric: tabular-nums).",
+        "section": "typography"
+      },
+      {
+        "name": "The Rules Before Shadows Rule",
+        "body": "Separate content with 1px seams and 2px graphite head rules first. A shadow is for an object that physically rests on, or floats over, the page.",
+        "section": "elevation"
+      },
+      {
+        "name": "The One Entrance Rule",
+        "body": "A page gets one authored entrance at the top. Everything after it reveals quietly or not at all.",
+        "section": "motion"
+      },
+      {
+        "name": "The Real Proof Only Rule",
+        "body": "Only evidenced claims appear: 45+ projects, the four real projects (Business Bay office IT, Al Ain 120 TR VRF, RAK 3-phase industrial power, Dubai AWS migration), seven Emirates, \"from\" prices for IT packages, and an instant calculator that is labelled as an estimate. Testimonials, star ratings, review counts, client logos, certifications or licence numbers, and live-activity pop-ups are not shown, because none exist yet.",
+        "section": "proof"
+      },
+      {
+        "name": "The Honest Placeholder Rule",
+        "body": "Where proof is not yet available, say so plainly (the client stories page reads \"Client stories are being recorded\" and is noindexed) and point to the project sheets or WhatsApp. Never fill the gap with invented quotes, faces or metrics.",
+        "section": "proof"
+      },
+      {
+        "name": "The Documentary Photo Rule",
+        "body": "Every image is a real photograph of the work (stock for now, Auxonium's own over time). No 3D renders, illustrations or concept imagery stand in for a trade. A stock photo next to a real project is labelled \"Representative photo\"."
+      }
+    ],
+    "dos": [
+      "Do set every page on ivory with the tile seam grid behind the hero, and keep section padding on the tile (96px desktop, 64px phone).",
+      "Do give every trade, service, standard, package and project its own AX spec code, set beside the thing it labels.",
+      "Do use ruled tables (2px graphite head, 1px strong-seam rows) for lists of services, standards, prices and contacts.",
+      "Do keep burgundy for WhatsApp and other primary actions, the one active selection, the current location, focus and errors.",
+      "Do use copper-ink for copper text and plain copper only for hairline bullets, dots and marks.",
+      "Do keep WhatsApp one tap away on every page: header button, dock on desktop, action bar on phones.",
+      "Do keep motion transform-only and skip it entirely under reduced motion.",
+      "Do use logical properties and test every component in Arabic RTL with Noto Kufi Arabic."
+    ],
+    "donts": [
+      "Don't use a stock hero photo over four icon cards, or present a stock photo as a photo of an Auxonium job.",
+      "Don't put a spec code or any small uppercase label above a heading as a section kicker.",
+      "Don't add gradients, glass panels or decorative glows; the only glow is the burgundy shadow on primary actions.",
+      "Don't use burgundy as a second decorative accent.",
+      "Don't use copper for text (3.3:1) or graphite-3 on ivory-deep (4.1:1).",
+      "Don't round corners past 4px, except the WhatsApp dock pill.",
+      "Don't show testimonials, ratings, client logos, certifications or activity pop-ups that are not real.",
+      "Don't hide content that is already on screen for a reveal, or run any entrance when reduced motion is on."
+    ]
+  }
+}

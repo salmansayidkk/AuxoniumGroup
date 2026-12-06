@@ -1,0 +1,792 @@
+{
+ "ac": {
+  "key": "ac",
+  "code": "AX-AC",
+  "name": "AC Mechanics",
+  "page": "ac-services.html",
+  "material": "Copper refrigerant line, insulated",
+  "seo": "AC Installation, Maintenance & Repair in the UAE | Auxonium",
+  "seodesc": "Split, ducted, cassette and VRF/VRV installation, preventive maintenance, emergency AC repair and ducting for homes and businesses across the UAE.",
+  "title": "AC Services",
+  "intro": "Professional HVAC services for offices, retail, warehouses and residences across the UAE. From installation to maintenance, we ensure optimal air conditioning performance.",
+  "servicesTitle": "Comprehensive AC Services",
+  "servicesDesc": "",
+  "whyTitle": "Why Choose Auxonium for AC Services",
+  "groups": [
+   {
+    "title": null,
+    "desc": "",
+    "items": [
+     {
+      "code": "AX-AC-01",
+      "title": "Installation & Commissioning",
+      "desc": "Expert AC installation services with precision load calculations, proper refrigerant charging, and comprehensive commissioning for maximum cooling efficiency and energy savings.",
+      "label": "What you get",
+      "list": [
+       "Split, ducted, cassette, VRF/VRV system installation",
+       "Load calculations and system sizing",
+       "Proper refrigerant handling and charging",
+       "Electrical connections and safety checks",
+       "Testing, commissioning and handover documentation"
+      ]
+     },
+     {
+      "code": "AX-AC-02",
+      "title": "Preventive Maintenance",
+      "desc": "Scheduled maintenance programs designed to maximize AC lifespan, reduce energy costs by up to 30%, and prevent unexpected breakdowns during peak summer months.",
+      "label": "Service includes",
+      "list": [
+       "Filter cleaning and replacement",
+       "Coil cleaning and sanitization",
+       "Belt tensioning and alignment",
+       "Electrical safety inspections",
+       "Performance testing and reports"
+      ]
+     },
+     {
+      "code": "AX-AC-03",
+      "title": "Emergency Repairs",
+      "desc": "Round-the-clock emergency response team ready to restore your comfort. Same-day service guarantee with certified technicians arriving within 2 hours across all UAE Emirates.",
+      "label": "Rapid response",
+      "list": [
+       "24/7 emergency call-out service",
+       "Rapid fault diagnosis and repair",
+       "Refrigerant leak detection and repair",
+       "Compressor and PCB repairs",
+       "Same-day service guarantee"
+      ]
+     },
+     {
+      "code": "AX-AC-04",
+      "title": "Ducting & Air Quality",
+      "desc": "Advanced duct fabrication and indoor air quality solutions that improve airflow efficiency, reduce allergens, and create healthier living and working environments throughout UAE.",
+      "label": "Specialized services",
+      "list": [
+       "Duct fabrication and installation",
+       "Insulation and sealing",
+       "Air balancing and testing",
+       "IAQ assessments and improvements",
+       "Sanitization and disinfection"
+      ]
+     },
+     {
+      "code": "AX-AC-05",
+      "title": "Commercial HVAC",
+      "desc": "Enterprise-grade HVAC solutions tailored for commercial properties. From high-rise offices to retail malls, we deliver climate control systems that ensure comfort while optimizing operational costs.",
+      "label": "Enterprise solutions",
+      "list": [
+       "Central air conditioning systems",
+       "VRF/VRV system installation",
+       "Building automation integration",
+       "Energy efficiency optimization",
+       "Maintenance contracts and SLAs"
+      ]
+     },
+     {
+      "code": "AX-AC-06",
+      "title": "Residential Services",
+      "desc": "Comprehensive home cooling solutions for villas, apartments, and townhouses. We provide whisper-quiet AC systems with smart controls, ensuring your family enjoys perfect indoor comfort year-round.",
+      "label": "Home solutions",
+      "list": [
+       "Split AC installation and repair",
+       "Window and portable AC services",
+       "Ductless mini-split systems",
+       "Regular maintenance packages",
+       "Warranty-backed repairs"
+      ]
+     }
+    ]
+   }
+  ],
+  "standards": [
+   {
+    "title": "Certified Technicians",
+    "desc": "Licensed HVAC professionals with SLAs and detailed reporting for every service."
+   },
+   {
+    "title": "Quality Assurance",
+    "desc": "Genuine parts, warranty-backed work, and comprehensive quality checks."
+   },
+   {
+    "title": "Rapid Response",
+    "desc": "All Emirates coverage with fast response times and emergency call-outs."
+   }
+  ],
+  "cta": {
+   "title": "Need AC Service or Installation?",
+   "desc": "Get a free consultation and quote for your AC requirements."
+  }
+ },
+ "electrical": {
+  "key": "electrical",
+  "code": "AX-EL",
+  "name": "Electrical Works",
+  "page": "electrical-services.html",
+  "material": "Copper busbar on insulators",
+  "seo": "Electrical Contractors in the UAE | Wiring, Panels, Lighting | Auxonium",
+  "seodesc": "Wiring and panel works, lighting, emergency call-outs, compliance testing and certification for commercial and residential properties across the UAE.",
+  "title": "Electrical Works",
+  "intro": "Certified electricians for commercial and residential projects across the UAE. Safe, reliable, and compliant electrical solutions for all your needs.",
+  "servicesTitle": "Comprehensive Electrical Services",
+  "servicesDesc": "",
+  "whyTitle": "Why Choose Auxonium for Electrical Services",
+  "groups": [
+   {
+    "title": null,
+    "desc": "",
+    "items": [
+     {
+      "code": "AX-EL-01",
+      "title": "Wiring & Panel Works",
+      "desc": "Professional electrical wiring and panel installation with proper load distribution, safety switches, and code compliance. Ensure safe and reliable power distribution throughout your property.",
+      "label": "What you get",
+      "list": [
+       "New circuit installations and upgrades",
+       "Electrical panelboards and distribution",
+       "Proper earthing and grounding systems",
+       "Load balancing and capacity planning",
+       "Safety switches and protection devices",
+       "Code compliance and inspections"
+      ]
+     },
+     {
+      "code": "AX-EL-02",
+      "title": "Lighting & Fixtures",
+      "desc": "Professional lighting design and installation with energy-efficient LED solutions, smart controls, and emergency lighting. Create the perfect ambiance while reducing energy costs by up to 70%.",
+      "label": "Installation services",
+      "list": [
+       "Indoor and outdoor lighting systems",
+       "LED retrofits and energy upgrades",
+       "Emergency lighting and exit signs",
+       "Smart lighting controls and automation",
+       "Decorative and architectural lighting",
+       "Landscape and security lighting"
+      ]
+     },
+     {
+      "code": "AX-EL-03",
+      "title": "Emergency Services",
+      "desc": "24/7 emergency electrical response team ready to handle power outages, electrical faults, and safety hazards. Same-day service with licensed electricians arriving within 2 hours across all Emirates.",
+      "label": "24/7 response",
+      "list": [
+       "Power outage diagnosis and restoration",
+       "Electrical fault finding and repair",
+       "Safety hazard identification",
+       "Circuit breaker and fuse replacements",
+       "Emergency generator connections",
+       "Same-day emergency call-outs"
+      ]
+     },
+     {
+      "code": "AX-EL-04",
+      "title": "Commercial Electrical",
+      "desc": "Enterprise electrical solutions for offices, retail spaces, warehouses, and industrial facilities. Complete power distribution systems, backup power, and electrical load management for business continuity.",
+      "label": "Enterprise solutions",
+      "list": [
+       "Office building electrical systems",
+       "Retail and warehouse installations",
+       "Industrial electrical maintenance",
+       "Data center power solutions",
+       "Backup power and UPS systems",
+       "Electrical load management"
+      ]
+     },
+     {
+      "code": "AX-EL-05",
+      "title": "Residential Services",
+      "desc": "Complete electrical solutions for homes, villas, and apartments including rewiring, kitchen/bathroom electrical, ceiling fans, and home automation. Keep your family safe with certified electrical installations.",
+      "label": "Home solutions",
+      "list": [
+       "House wiring and rewiring",
+       "Kitchen and bathroom electrical",
+       "Ceiling fan installations",
+       "Outdoor electrical outlets",
+       "Electrical safety inspections",
+       "Home automation systems"
+      ]
+     },
+     {
+      "code": "AX-EL-06",
+      "title": "Compliance & Safety",
+      "desc": "Comprehensive electrical safety inspections, code compliance testing, and certification services. Ensure your electrical systems meet UAE regulations with proper documentation and electrical installation certificates.",
+      "label": "Certification services",
+      "list": [
+       "Electrical safety inspections",
+       "Code compliance testing",
+       "Certification and documentation",
+       "Ground fault testing",
+       "Insulation resistance testing",
+       "Electrical installation certificates"
+      ]
+     }
+    ]
+   }
+  ],
+  "standards": [
+   {
+    "title": "Licensed Professionals",
+    "desc": "Certified electricians with proper licensing and compliance documentation for all work."
+   },
+   {
+    "title": "Safety First",
+    "desc": "Quality materials, neat installations, and comprehensive safety protocols with warranty."
+   },
+   {
+    "title": "Rapid Response",
+    "desc": "All Emirates coverage with rapid dispatch and emergency call-out services."
+   }
+  ],
+  "cta": {
+   "title": "Need Electrical Services?",
+   "desc": "Get a free consultation and quote for your electrical requirements."
+  }
+ },
+ "fitout": {
+  "key": "fitout",
+  "code": "AX-FO",
+  "name": "Fit-out",
+  "page": "fitout-services.html",
+  "material": "Gypsum tile, fluted glass, aluminium profile",
+  "seo": "Interior Fit-out in the UAE | Gypsum, Glass Partitions, Joinery | Auxonium",
+  "seodesc": "Turnkey office, retail, hospitality and residential fit-out: interior design, gypsum ceilings, glass partitions, flooring, joinery and MEP coordination.",
+  "title": "Fit-out Services",
+  "intro": "Turnkey interior fit-out solutions for offices, retail, hospitality and residential spaces. We deliver design, build and handover with quality, speed and compliance.",
+  "servicesTitle": "Comprehensive Fitout Solutions",
+  "servicesDesc": "",
+  "whyTitle": "Why Choose Auxonium for Fitouts",
+  "groups": [
+   {
+    "title": null,
+    "desc": "",
+    "items": [
+     {
+      "code": "AX-FO-01",
+      "title": "Interior Design",
+      "desc": "Concept to detailed design with mood boards, 3D renders and material selections aligned to your brand and budget.",
+      "label": "Scope includes",
+      "list": [
+       "Space planning and layouts",
+       "3D visualization and renders",
+       "Material and finishes schedule",
+       "Lighting and ceiling design",
+       "Authority compliance guidance"
+      ]
+     },
+     {
+      "code": "AX-FO-02",
+      "title": "Gypsum Works",
+      "desc": "False ceilings, bulkheads, feature walls and acoustics executed with precision and clean finishing.",
+      "label": "Deliverables",
+      "list": [
+       "False ceilings and bulkheads",
+       "Cove lighting integrations",
+       "Acoustic and fire-rated systems",
+       "Decorative gypsum features",
+       "Paint-ready finishing"
+      ]
+     },
+     {
+      "code": "AX-FO-03",
+      "title": "Glass & Partition Systems",
+      "desc": "Frameless glass, aluminum partitions and demountable systems for modern, flexible spaces.",
+      "label": "Options",
+      "list": [
+       "Frameless and framed glass",
+       "Acoustic and fire-rated partitions",
+       "Aluminum and gypsum partitions",
+       "Doors, hardware and decals",
+       "Privacy films and branding"
+      ]
+     },
+     {
+      "code": "AX-FO-04",
+      "title": "Flooring & Joinery",
+      "desc": "Vinyl, carpet, tiles and custom joinery including counters, cabinets and feature elements.",
+      "label": "Materials",
+      "list": [
+       "Luxury vinyl, carpet tiles, porcelain",
+       "Skirtings and transitions",
+       "Custom joinery and carpentry",
+       "Stone and solid-surface counters",
+       "Factory finishing and installation"
+      ]
+     },
+     {
+      "code": "AX-FO-05",
+      "title": "Painting & Handover",
+      "desc": "Premium painting systems, snag rectification and thorough handover with documentation and warranties.",
+      "label": "Quality assurance",
+      "list": [
+       "Surface prep and priming",
+       "Low-VOC and durable paints",
+       "Snag lists and rectification",
+       "Final cleaning and polishing",
+       "Warranty documentation"
+      ]
+     },
+     {
+      "code": "AX-FO-06",
+      "title": "MEP Coordination",
+      "desc": "Seamless integration of mechanical, electrical and plumbing with coordinated layouts and clash-free installation.",
+      "label": "Coordination scope",
+      "list": [
+       "Coordinated MEP shop drawings",
+       "HVAC diffuser and lighting alignment",
+       "Access and maintenance planning",
+       "On-site coordination with trades",
+       "As-built documentation"
+      ]
+     }
+    ]
+   }
+  ],
+  "standards": [
+   {
+    "title": "Design to Handover",
+    "desc": "Single partner accountable for design, approvals, build, quality checks and handover."
+   },
+   {
+    "title": "Compliance & Safety",
+    "desc": "Authority coordination and adherence to safety, fire and acoustic requirements."
+   },
+   {
+    "title": "On-Time Delivery",
+    "desc": "Realistic schedules and transparent progress tracking to meet your opening dates."
+   }
+  ],
+  "cta": {
+   "title": "Planning a Fitout?",
+   "desc": "Get a free consultation and estimate for your workspace or home interior."
+  }
+ },
+ "it": {
+  "key": "it",
+  "code": "AX-IT",
+  "name": "IT Solutions",
+  "page": "it-services.html",
+  "material": "Fibre patch lead, OS2 single-mode",
+  "seo": "IT Solutions in the UAE | Office IT, Cloud, Security | Auxonium",
+  "seodesc": "Office IT setup, structured cabling, servers, Microsoft 365, Azure and AWS, cybersecurity, CCTV and AMC support across all seven Emirates. WhatsApp Auxonium for a quote.",
+  "title": "Complete IT Solutions & Support",
+  "intro": "Comprehensive IT services from infrastructure setup to cloud migration (AWS, Azure, Microsoft 365), cybersecurity, SOC monitoring, CCTV, and flexible support models. We deliver end-to-end solutions with annual maintenance contracts (AMC) and cost-effective remote support across UAE.",
+  "servicesTitle": "Comprehensive IT Services",
+  "servicesDesc": "End-to-end IT solutions from infrastructure setup to cloud migration, security, and managed support services across UAE.",
+  "whyTitle": "Why Choose Our Support Services?",
+  "groups": [
+   {
+    "title": "Infrastructure & On-Premises",
+    "desc": "",
+    "items": [
+     {
+      "code": "AX-IT-01",
+      "title": "Office Infrastructure",
+      "desc": "Complete turnkey office IT setup including structured cabling, network design, workstation deployment, and comprehensive documentation. Get your office operational in days, not weeks.",
+      "label": "What you get",
+      "list": [
+       "Structured cabling (Cat6/Cat7), racks, patch panels, labeling",
+       "LAN/WLAN design, Wi-Fi surveys, AP placement, segmentation",
+       "Workstation imaging, rollout, asset inventory and handover",
+       "UPS sizing, monitoring and alerting",
+       "Server room design and setup",
+       "Network security integration and firewall deployment",
+       "IP address planning and subnet configuration",
+       "Voice and video conferencing setup",
+       "Print server and printer deployment",
+       "IT asset management and tracking systems",
+       "Comprehensive documentation and network diagrams",
+       "Staff training and handover sessions"
+      ]
+     },
+     {
+      "code": "AX-IT-02",
+      "title": "Networking & Cabling",
+      "desc": "Enterprise-grade network infrastructure with high availability, redundant links, and failover capabilities. Build a rock-solid foundation for your business communications and data flow.",
+      "label": "We handle",
+      "list": [
+       "LAN/WAN design and implementation",
+       "VLANs, QoS, SD-WAN, and site-to-site VPN",
+       "Firewalls, Routers, Switches, and wireless controllers",
+       "Network security and access control policies",
+       "Redundancy, HA firewalls, failover and load balancing",
+       "Wireless site surveys and heat mapping",
+       "Wi-Fi optimization and coverage planning",
+       "Network monitoring and management tools",
+       "Bandwidth management and traffic shaping",
+       "Network segmentation for security",
+       "Network performance testing and optimization",
+       "Comprehensive network documentation and diagrams",
+       "Staff training on network operations"
+      ]
+     },
+     {
+      "code": "AX-IT-03",
+      "title": "Servers & Virtualization",
+      "desc": "Powerful Windows and Linux server deployment with virtualization technologies (Hyper-V, VMware, Proxmox) that maximize hardware utilization and reduce operational costs by up to 60%.",
+      "label": "Deliverables",
+      "list": [
+       "Windows and Linux server deployment and configuration",
+       "Active Directory design and implementation",
+       "Group Policy Objects (GPO) and user management",
+       "DNS, DHCP, and network services configuration",
+       "File and print server setup",
+       "Hyper-V, VMware, and Proxmox virtualization",
+       "Server clustering and high availability (HA)",
+       "Virtual machine management and optimization",
+       "Web servers (NGINX, Apache, IIS)",
+       "Database servers (MySQL, PostgreSQL, SQL Server)",
+       "Application server deployment and configuration",
+       "Server monitoring and alerting systems",
+       "Performance tuning and capacity planning",
+       "Server backup and recovery configuration",
+       "Comprehensive server documentation and runbooks"
+      ]
+     },
+     {
+      "code": "AX-IT-04",
+      "title": "Backup & Disaster Recovery",
+      "desc": "Comprehensive data protection with automated on-site and cloud backups, disaster recovery planning, and rapid restore capabilities. Protect your business from data loss with enterprise-grade backup solutions.",
+      "label": "What's included",
+      "list": [
+       "On-site and cloud backup solutions",
+       "Automated backup schedules with monitoring",
+       "Multiple backup retention policies (daily, weekly, monthly)",
+       "Database and application-specific backups",
+       "Backup encryption and secure storage",
+       "Disaster recovery planning and documentation",
+       "DR site setup and replication",
+       "Regular backup testing and validation",
+       "Rapid restore capabilities with RTO/RPO compliance",
+       "Bare-metal recovery options",
+       "Cloud backup integration (AWS S3, Azure Blob)",
+       "Backup reporting and alerting",
+       "Quarterly DR drills and testing",
+       "Disaster recovery runbooks and procedures"
+      ]
+     },
+     {
+      "code": "AX-IT-05",
+      "title": "Hardware & OS Installation",
+      "desc": "Complete hardware procurement and deployment services with Windows/Linux OS installation, software licensing, driver configuration, and system optimization for peak performance.",
+      "label": "Services",
+      "list": [
+       "Hardware procurement and vendor management",
+       "Desktop and laptop setup (PCs, Macs, workstations)",
+       "Printer, scanner, and peripheral device installation",
+       "Windows and Linux OS installation and configuration",
+       "Operating system upgrades and migrations",
+       "Software deployment and package management",
+       "Software licensing management and compliance",
+       "Driver installation and hardware optimization",
+       "System performance tuning and optimization",
+       "Security hardening and patch management",
+       "Disk encryption and data protection setup",
+       "BIOS/UEFI configuration and security settings",
+       "Asset tagging and inventory management",
+       "Warranty registration and support setup",
+       "User profile migration and data transfer",
+       "Post-deployment testing and quality assurance"
+      ]
+     },
+     {
+      "code": "AX-IT-06",
+      "title": "Email & Domain Service",
+      "desc": "Complete domain and email solutions with custom domain configuration, professional email setup, and affordable website hosting. Establish your online presence with reliable services at competitive prices.",
+      "label": "Services included",
+      "list": [
+       "Domain Configuration as per company requirements",
+       "Custom email setup for custom domains at low prices",
+       "Website hosting for cheap prices with reliable uptime",
+       "Domain registration and renewal management",
+       "DNS configuration and management",
+       "Email hosting with spam filtering and security",
+       "SSL certificate installation and management",
+       "Subdomain creation and management",
+       "Email forwarding and auto-responder setup",
+       "Domain transfer services",
+       "Professional email addresses (info@, sales@, support@)",
+       "Webmail access configuration",
+       "Email backup and archiving solutions",
+       "Multi-domain management for businesses",
+       "24/7 technical support for domain and email issues"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Cloud Solutions & Migration",
+    "desc": "Comprehensive cloud services across AWS, Azure, and Microsoft 365. We help you migrate, optimize costs, and maintain secure cloud infrastructure.",
+    "items": [
+     {
+      "code": "AX-IT-07",
+      "title": "Microsoft 365",
+      "desc": "Complete Microsoft 365 tenant setup, migration, and optimization. Email, collaboration, security, and productivity all in one platform.",
+      "label": "Services",
+      "list": [
+       "Tenant setup and domain configuration",
+       "Email migration (Exchange, Gmail, IMAP)",
+       "OneDrive and SharePoint setup",
+       "Teams deployment and configuration",
+       "Entra ID (Azure AD) and SSO setup",
+       "MFA and conditional access policies",
+       "Security & compliance configuration",
+       "Intune device management",
+       "User training and adoption programs",
+       "Ongoing optimization and support"
+      ]
+     },
+     {
+      "code": "AX-IT-08",
+      "title": "Azure Cloud Services",
+      "desc": "Enterprise-grade Azure infrastructure, application hosting, and hybrid cloud solutions. Scale seamlessly with Microsoft Azure.",
+      "label": "Capabilities",
+      "list": [
+       "Azure infrastructure design and deployment",
+       "Virtual machines, app services, and containers",
+       "Azure AD and identity management",
+       "Storage solutions (Blob, Files, Disk)",
+       "Azure SQL and database services",
+       "Networking (VNet, VPN, ExpressRoute)",
+       "Azure Backup and disaster recovery",
+       "Cost optimization and monitoring",
+       "DevOps pipelines (Azure DevOps)",
+       "Security hardening and compliance"
+      ]
+     },
+     {
+      "code": "AX-IT-09",
+      "title": "AWS Cloud Services",
+      "desc": "Scalable AWS infrastructure, migration services, and cloud-native solutions. Build, deploy, and manage on Amazon Web Services.",
+      "label": "Offerings",
+      "list": [
+       "EC2, ECS, and Lambda serverless computing",
+       "S3, EBS, and storage solutions",
+       "RDS, DynamoDB, and database services",
+       "VPC, CloudFront, and networking",
+       "IAM and security configuration",
+       "CloudWatch monitoring and logging",
+       "Backup and disaster recovery (Backup, DR)",
+       "Cost optimization and Reserved Instances",
+       "DevOps and CI/CD (CodePipeline, CodeDeploy)",
+       "Migration services (AWS Migration Hub)"
+      ]
+     },
+     {
+      "code": "AX-IT-10",
+      "title": "Hybrid Cloud Solutions",
+      "desc": "Seamlessly connect on-premises infrastructure with cloud services for optimal flexibility and cost efficiency.",
+      "label": "Includes",
+      "list": [
+       "VPN and ExpressRoute connectivity",
+       "Hybrid identity (Azure AD Connect)",
+       "Hybrid backup strategies",
+       "Cross-cloud management"
+      ]
+     },
+     {
+      "code": "AX-IT-11",
+      "title": "Cloud Cost Optimization",
+      "desc": "Reduce cloud spending by up to 40% through right-sizing, Reserved Instances, and intelligent resource management.",
+      "label": "Includes",
+      "list": [
+       "Cost analysis and optimization audits",
+       "Reserved Instance recommendations",
+       "Auto-scaling and scheduling policies",
+       "Ongoing cost monitoring and alerts"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "AI Automation Solutions",
+    "desc": "Intelligent workflow automation using cutting-edge tools like n8n to streamline business processes and marketing strategies.",
+    "items": [
+     {
+      "code": "AX-IT-12",
+      "title": "Workflow Automation with n8n",
+      "desc": "Automate repetitive tasks and integrate disparate systems with our n8n workflow automation solutions. Reduce manual effort and eliminate errors.",
+      "label": "Automation Capabilities",
+      "list": [
+       "Data synchronization between platforms",
+       "Automated report generation and distribution",
+       "Customer onboarding workflows",
+       "Lead qualification and routing",
+       "Invoice processing automation",
+       "Employee offboarding procedures",
+       "Social media post scheduling",
+       "Email campaign automation",
+       "CRM data enrichment",
+       "System monitoring and alerting",
+       "File processing and organization",
+       "Custom API integrations"
+      ]
+     },
+     {
+      "code": "AX-IT-13",
+      "title": "Marketing Strategy Automation",
+      "desc": "Supercharge your marketing efforts with AI-driven automation that personalizes customer experiences and optimizes campaign performance.",
+      "label": "Marketing Solutions",
+      "list": [
+       "Email drip campaigns with dynamic content",
+       "Lead scoring and nurturing workflows",
+       "Social media content scheduling",
+       "Personalized product recommendations",
+       "Customer segmentation automation",
+       "A/B testing campaign management",
+       "Conversion tracking and attribution",
+       "Retargeting campaign automation",
+       "Customer journey mapping",
+       "ROI analytics and reporting",
+       "Chatbot lead qualification",
+       "Dynamic pricing strategies"
+      ]
+     }
+    ],
+    "notes": [
+     {
+      "title": "Time Savings",
+      "desc": "Automate routine tasks and reclaim valuable hours for strategic initiatives."
+     },
+     {
+      "title": "Cost Reduction",
+      "desc": "Reduce operational costs by eliminating manual processes and human error."
+     },
+     {
+      "title": "Scalability",
+      "desc": "Handle growing workloads effortlessly with automated scaling solutions."
+     }
+    ]
+   },
+   {
+    "title": "Security & SOC Services",
+    "desc": "Multi-layered cybersecurity with 24/7 Security Operations Center (SOC) monitoring. Protect your business from threats and ensure compliance.",
+    "items": [
+     {
+      "code": "AX-IT-14",
+      "title": "Cyber Security Solutions",
+      "desc": "Comprehensive security framework protecting your network, endpoints, and data from cyber threats and vulnerabilities.",
+      "label": "Security Stack",
+      "list": [
+       "Next-generation firewalls (NGFW)",
+       "Intrusion Prevention/Detection (IPS/IDS)",
+       "Endpoint Detection & Response (EDR)",
+       "Advanced threat protection",
+       "Web filtering and content security",
+       "Email security (anti-phishing, anti-spam)",
+       "Vulnerability scanning and management",
+       "Security assessments and penetration testing",
+       "Security awareness training programs",
+       "Incident response planning and playbooks",
+       "Compliance frameworks (ISO 27001, GDPR)"
+      ]
+     },
+     {
+      "code": "AX-IT-15",
+      "title": "SOC (Security Operations Center)",
+      "desc": "24/7 security monitoring, threat detection, and incident response. Proactive protection with round-the-clock SOC services.",
+      "label": "SOC Services",
+      "list": [
+       "24/7 security monitoring and alerting",
+       "Threat detection and analysis",
+       "Security incident investigation",
+       "Real-time threat intelligence",
+       "SIEM (Security Information & Event Management)",
+       "Log aggregation and analysis",
+       "Incident response and remediation",
+       "Security dashboards and reporting",
+       "Threat hunting and proactive analysis",
+       "Compliance monitoring and reporting",
+       "Monthly security reports and recommendations"
+      ]
+     },
+     {
+      "code": "AX-IT-16",
+      "title": "CCTV & Surveillance",
+      "desc": "Advanced IP CCTV systems with remote monitoring, cloud storage, and AI-powered analytics. Keep your premises secure 24/7.",
+      "label": "Features",
+      "list": [
+       "IP camera installation and configuration",
+       "NVR/DVR setup and management",
+       "Remote viewing via mobile/web apps",
+       "Cloud storage and backup options",
+       "Motion detection and alerts",
+       "Night vision and PTZ cameras",
+       "Video analytics (face recognition, vehicle tracking)",
+       "Integration with access control systems",
+       "Compliance with privacy regulations",
+       "Maintenance and support contracts"
+      ]
+     },
+     {
+      "code": "AX-IT-17",
+      "title": "Access Control & Biometrics",
+      "desc": "Biometric access control systems with attendance integration, visitor management, and comprehensive security protocols.",
+      "label": "Solutions",
+      "list": [
+       "Biometric readers (fingerprint, face, iris)",
+       "Card and PIN access systems",
+       "Attendance and time tracking",
+       "HR system integration",
+       "Visitor management systems",
+       "Door lock and access point integration",
+       "Access level and zone management",
+       "Audit logs and reporting",
+       "Mobile access credentials",
+       "Emergency lockdown capabilities"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Support Models & Maintenance",
+    "desc": "Flexible support options tailored to your needs. Choose from Annual Maintenance Contracts (AMC) or remote support for cost-effective IT management.",
+    "items": [
+     {
+      "code": "AX-IT-18",
+      "title": "Annual Maintenance Contract (AMC)",
+      "desc": "Comprehensive annual support covering all your IT infrastructure needs. Predictable costs with proactive maintenance and priority support.",
+      "label": "AMC Benefits",
+      "list": [
+       "Fixed annual pricing for budget planning",
+       "Priority response times (SLA-based)",
+       "Proactive monitoring and maintenance",
+       "Regular health checks and assessments",
+       "Scheduled preventive maintenance",
+       "Software updates and patching",
+       "Hardware warranty management",
+       "Unlimited remote support (during business hours)",
+       "On-site support as per contract terms",
+       "Quarterly reviews and reporting",
+       "24/7 emergency support options",
+       "Cost savings vs. pay-per-incident"
+      ]
+     },
+     {
+      "code": "AX-IT-19",
+      "title": "Remote Support Services",
+      "desc": "Cost-effective remote IT support for day-to-day issues, quick resolutions, and ongoing maintenance. Maximize efficiency while minimizing costs.",
+      "label": "Remote Support Features",
+      "list": [
+       "Remote desktop and server access",
+       "Quick issue resolution (usually within hours)",
+       "Software installation and updates",
+       "Configuration and troubleshooting",
+       "System optimization and tuning",
+       "Security patch management",
+       "Backup monitoring and verification",
+       "User support and training",
+       "Flexible pricing models (per-hour or monthly)",
+       "Cost optimization (up to 60% savings vs. on-site)",
+       "Extended hours support available",
+       "Documentation and knowledge base access"
+      ]
+     }
+    ]
+   }
+  ],
+  "standards": [],
+  "cta": {
+   "title": "Have an IT job in mind?",
+   "desc": "Whether you need cloud migration, security services, SOC monitoring, or ongoing IT support, we're here to help."
+  }
+ }
+}

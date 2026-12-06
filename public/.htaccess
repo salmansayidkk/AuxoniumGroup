@@ -1,0 +1,56 @@
+# Auxonium static site on Apache / cPanel. Uploaded with the contents of dist/.
+Options -Indexes
+ServerSignature Off
+DirectoryIndex index.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # HTTPS first, then the canonical bare domain
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^ https://auxonium.com%{REQUEST_URI} [L,R=301]
+  RewriteCond %{HTTP_HOST} ^www\.auxonium\.com$ [NC]
+  RewriteRule ^ https://auxonium.com%{REQUEST_URI} [L,R=301]
+  # never serve dotfiles (except .well-known), sources, notes or server code if they are uploaded by mistake
+  RewriteRule (^|/)\.(?!well-known/) - [F]
+  RewriteRule (^|/)(server|node_modules|src|build|content)(/|$) - [F]
+  RewriteRule \.(md|py|sh|bat|ps1|log|env|json|lock|map)$ - [F,NC]
+  RewriteCond %{REQUEST_URI} !^/robots\.txt$
+  RewriteRule \.txt$ - [F,NC]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains" "expr=%{HTTPS} == 'on'"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "DENY"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  # Scripts and styles are all first-party files (no inline script). Style attributes are used for layout positions.
+  # form-action allows the FormSubmit quote form; WhatsApp is opened as a normal link, so it needs no entry.
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co; frame-ancestors 'none'; upgrade-insecure-requests"
+  Header unset X-Powered-By
+
+  # caching: hashed build assets forever, HTML always revalidated
+  <FilesMatch "\.(js|css|woff2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(webp|png|jpg|jpeg|svg|ico)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_mime.c>
+  AddType font/woff2 .woff2
+  AddType image/webp .webp
+  AddType application/javascript .js
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/xml text/xml
+</IfModule>
+
+ErrorDocument 404 /index.html
