@@ -61,7 +61,7 @@ function initBooking() {
   const now = new Date();
   for (let i = 1, added = 0; added < 12 && i < 20; i++) {
     const d = new Date(now); d.setDate(now.getDate() + i);
-    if (d.getDay() === 5) continue; // Friday off
+    if (d.getDay() === 0) continue; // closed on Sundays
     added++;
     const b = document.createElement('button');
     b.type = 'button';
