@@ -1,0 +1,11 @@
+node_modules/
+dist/
+server/node_modules/
+server/.env
+.env
+.env.*
+.impeccable/questions/
+.impeccable/review/
+.impeccable/mocks/
+desktop.ini
+!server/.env.example

@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-06T07:32:43.413Z",
+        "reason": "agent: detector reads unstyled HTML; computed sizes in browser are h1 68px, h2 55px, body 16-21px (fluid type scale in src/styles/main.css)"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "portfolio-gallery.html"
+        ],
+        "createdAt": "2026-12-06T07:32:43.596Z",
+        "reason": "agent: detector reads unstyled HTML; computed sizes in browser are h1 68px, h2 55px, body 16-21px (fluid type scale in src/styles/main.css)"
+      }
+    ]
+  }
+}
