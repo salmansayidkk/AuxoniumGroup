@@ -1,6 +1,7 @@
 // Quote form: sub-service lists, validation with inline errors, reply-to.
 // Values are only ever written with textContent / option constructors (no HTML sinks).
 const SUB = {
+  'Websites & Apps': ['Business website', 'E-commerce store', 'Web or mobile app', 'Website redesign', 'Automation & integrations'],
   'IT Solutions': ['Office setup and rollouts', 'Networking and cabling', 'CCTV and access control', 'Servers and virtualization', 'Cloud (Microsoft 365, Azure, AWS)', 'Backup and disaster recovery', 'Hardware and OS installation', 'Email and domain', 'AMC or remote support'],
   'AC Mechanics': ['New installation', 'Preventive maintenance', 'Troubleshooting and repair', 'Ducting and air quality', 'Gas refill and charging', 'VRF/VRV systems'],
   'Electrical Works': ['Wiring and panel works', 'Lighting and fixtures', 'Compliance and testing', 'Emergency call-out', 'Commercial electrical', 'Residential electrical'],
@@ -33,6 +34,9 @@ export function initForms() {
   // prefill the service from ?service= links (whitelisted values only)
   const pre = new URLSearchParams(location.search).get('service');
   if (pre && SUB[pre]) { service.value = pre; service.dispatchEvent(new Event('change')); }
+
+  const requestedType = new URLSearchParams(location.search).get('type');
+  if (requestedType && (SUB[service.value] || []).includes(requestedType)) sub.value = requestedType;
 
   const rules = {
     'f-name': (v) => (v.trim().length >= 2 ? '' : 'Enter your name.'),

@@ -1,0 +1,39 @@
+.model-stage { position: relative; width: 100%; aspect-ratio: 1.16; isolation: isolate; background: radial-gradient(ellipse at 50% 64%,#34483a66,transparent 66%); }
+.model-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; touch-action: pan-y; }
+.model-stage canvas:active { cursor: grabbing; }
+.model-stage canvas:focus-visible { outline: 2px solid #c4d7b1; outline-offset: -4px; border-radius: 12px; }
+.model-stage .model-fallback { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.model-stage .model-fallback[hidden] { display: none; }
+.model-controls, .model-filter, .model-help, .model-status { display: none; }
+[data-model-ready="true"] .model-controls { display: flex; justify-content: center; flex-wrap: wrap; gap: 7px; margin-top: -12px; position: relative; }
+.model-controls button { display: inline-flex; align-items: center; justify-content: center; min-height: 40px; min-width: 40px; padding: 8px 12px; color: #e4eddf; background: #253027b3; border: 1px solid #596b55; border-radius: 30px; font-size: .7rem; cursor: pointer; }
+.model-controls button:hover { background: #3d5038; }
+[data-model-ready="true"] .model-filter { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: 18px; }
+.model-filter button { border: 1px solid #56644f; background: transparent; color: #d6e0ce; border-radius: 4px; min-height: 36px; padding: 7px 10px; font-size: .65rem; cursor: pointer; }
+.model-filter button[aria-pressed="true"] { background: #c4d7b1; border-color: #c4d7b1; color: #192019; }
+[data-model-ready="true"] .model-help { display: block; font-size: .62rem; text-align: center; color: #aebdaa; margin-top: 12px; }
+[data-model-ready="true"] .model-status { display: block; min-height: 2.8em; font-size: .72rem; text-align: center; color: #d0dcc9; margin: 13px auto 0; max-width: 48ch; }
+[data-model-ready="true"] .model-static-caption { display: none; }
+.all-services-visual:has(.model-stage) .showcase__label { padding-bottom: 0; }
+@media(max-width:900px) { .model-stage { aspect-ratio: 1.25; } }
+@media(max-width:420px) { .model-stage { aspect-ratio: 1; } .model-controls button { padding-inline: 10px; }.model-filter button { font-size: .62rem; } }
+[data-model-ready="false"] .model-stage canvas { visibility: hidden; }
+
+.model-views { display: none; }
+[data-model-ready="true"] .model-views { display: flex; justify-content: center; gap: 4px; margin: 18px auto 0; width: fit-content; padding: 4px; border: 1px solid #52604c; border-radius: 30px; background: #202a22; }
+.model-views button { background: transparent; color: #c3cebd; border: 0; border-radius: 24px; min-height: 38px; padding: 8px 16px; font-size: .7rem; cursor: pointer; }
+.model-views button[aria-pressed="true"] { background: #c4d7b1; color: #192019; }
+
+/* Do not show the older illustration as a loading poster for the live model. */
+[data-model-state="loading"] .model-fallback { visibility: hidden; }
+.model-loading { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 14px; color: #c4d2bb; font-size: .8rem; text-align: center; padding: 20px; }
+.model-loading__symbol { font-size: 4rem; line-height: 1; color: #93aa83; }
+[data-model-state="ready"] .model-loading, [data-model-state="fallback"] .model-loading { display: none; }
+[data-model-state="loading"] .model-static-caption { display: none; }
+
+.office-dialog { width: min(1180px,96vw); max-width: 96vw; max-height: 94svh; padding: 28px; background: #191d1c; color: #edf0e6; border: 1px solid #66705f; border-radius: 12px; overflow-y: auto; }
+.office-dialog::backdrop { background: #080d0bdd; backdrop-filter: blur(8px); }
+.office-dialog__head { display: flex; justify-content: space-between; align-items: start; gap: 20px; }.office-dialog__head h2 { color: #edf0e6; font-size: clamp(1.5rem,3vw,2.5rem); }.office-dialog__head .eyebrow { font-size: .6rem; margin-bottom: 10px; color: #c4d7b1; }
+.office-dialog__close { background: #303c30; color: #fff; border: 1px solid #718069; border-radius: 50%; width: 44px; height: 44px; flex-shrink: 0; font-size: 1.5rem; cursor: pointer; }
+.office-dialog__intro { font-size: .85rem; color: #c2cdbb; margin-top: 14px; }.office-dialog .model-stage { height: clamp(280px,54svh,620px); aspect-ratio: auto; }.office-dialog .model-stage canvas { touch-action: none; }.office-dialog .model-static-caption { text-align: center; font-size: .85rem; }
+@media(max-width:600px){.office-dialog{padding:18px 12px}.office-dialog .model-stage{height:350px}.office-dialog__intro{font-size:.78rem}.office-dialog .model-filter{gap:5px}}

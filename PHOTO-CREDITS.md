@@ -1,6 +1,6 @@
 # Photo credits
 
-All photographs in `public/photos/` are from [Pexels](https://www.pexels.com) under the [Pexels License](https://www.pexels.com/license/): free for commercial use, no attribution required. They were downloaded from the Pexels CDN, centre-cropped (16:9 for headers, 4:3 for cards) and re-encoded as WebP. Attribution is kept here as good practice.
+The original stock photographs in `public/photos/` are from [Pexels](https://www.pexels.com) under the [Pexels License](https://www.pexels.com/license/): free for commercial use, no attribution required. They were downloaded from the Pexels CDN, centre-cropped (16:9 for headers, 4:3 for cards) and re-encoded as WebP. Attribution is kept here as good practice.
 
 Before replacing a photo, keep the same file names and sizes (`-1800`/`-900` for headers, `-800`/`-480` for cards), or update the maps at the top of `build/render.js`. Real photos of Auxonium jobs should replace the stock ones over time, starting with the project sheets.
 
@@ -51,3 +51,15 @@ Before replacing a photo, keep the same file names and sizes (`-1800`/`-900` for
 | `pj-ac` | Card | https://www.pexels.com/photo/30210086/ |
 | `pj-elec` | Card | https://www.pexels.com/photo/17842832/ |
 | `pj-cloud` | Card | https://www.pexels.com/photo/5480781/ |
+
+## IT imagery revision — December 2026
+
+- `generated-it-hero-*.jpg` and `generated-it-office-*.jpg`: generated using OpenAI built-in image generation; representative office/server-room illustration, not an Auxonium project photograph.
+- `generated-it-soc-*.jpg`: generated using OpenAI built-in image generation; illustrative cybersecurity analyst scene, not an actual Auxonium SOC or product screenshot.
+- `public/illustrations/it-*.svg`: original service-concept diagrams authored for this site. Cost bars are illustrative; no savings or performance figures are claimed. Cloud diagrams are conceptual, not deployment instructions or vendor screenshots.
+- `auxonium-connected-workspace.jpg`: generated architectural illustration used in the homepage hero.
+- Original stock image files and their attribution are retained. Updated build mappings use the replacements above.
+
+## Photographic replacements
+
+The eight IT service diagrams have been replaced by generated photographic illustrations: `generated-it-{backup,email,azure,aws,hybrid,cost,automation,security}-*.jpg`. These represent service scenarios, not actual Auxonium staff, projects, vendor facilities, or product screenshots. Diagram source files are retained but no longer displayed.

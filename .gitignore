@@ -9,3 +9,4 @@ server/.env
 .impeccable/mocks/
 desktop.ini
 !server/.env.example
+*.zip

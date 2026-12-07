@@ -1,4 +1,6 @@
 import './styles/main.css';
+import './styles/digital.css';
+import { initDigital } from './digital.js';
 import { initI18n } from './i18n.js';
 import { initForms } from './forms.js';
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -101,6 +103,7 @@ async function initMotion() {
 
 // ---------- boot ----------
 document.querySelectorAll('[data-year]').forEach((el) => { el.textContent = String(new Date().getFullYear()); });
+initDigital();
 initNav();
 initDock();
 initSubnav();
@@ -110,3 +113,23 @@ initMotion();
 if (document.getElementById('estimate') || document.getElementById('booking')) {
   import('./tools.js').then((m) => m.initTools());
 }
+
+// The approved illustration stays visible; pointer movement adds only a subtle tilt.
+const portrait = document.querySelector('[data-office-portrait] .office-portrait__stage');
+if (portrait) {
+  const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
+  const resetPortrait = () => { portrait.style.transform = ''; };
+  portrait.addEventListener('pointermove', (event) => {
+    if (reduceMotion.matches || !finePointer.matches) return;
+    const bounds = portrait.getBoundingClientRect();
+    const x = Math.max(-.5, Math.min(.5, (event.clientX - bounds.left) / bounds.width - .5));
+    const y = Math.max(-.5, Math.min(.5, (event.clientY - bounds.top) / bounds.height - .5));
+    portrait.style.transform = `perspective(1100px) rotateX(${-y * 4}deg) rotateY(${x * 5}deg)`;
+  });
+  portrait.addEventListener('pointerleave', resetPortrait);
+  portrait.addEventListener('pointercancel', resetPortrait);
+  reduceMotion.addEventListener('change', resetPortrait);
+  finePointer.addEventListener('change', resetPortrait);
+}
+
+import('./office-explorer.js').then(({ initOfficeExplorer }) => initOfficeExplorer());

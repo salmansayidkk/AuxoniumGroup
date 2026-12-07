@@ -31,15 +31,19 @@ npm run preview    # serves dist/ on http://127.0.0.1:5181
 
 `public/og-image.png` (1200 x 630) is a composition of the headline and the four hero photos. If you change the hero photos, regenerate it: make a 1200 x 630 HTML page that uses the same photos and fonts, open it in a browser, and screenshot it.
 
-## Deploy (cPanel / shared hosting)
+## Deploy (DirectAdmin / cPanel shared hosting)
 
-1. `npm run build`
-2. Upload the **contents** of `dist/` (including the hidden `.htaccess`) to `public_html/`.
-3. Check:
-   - `https://auxonium.com` loads over HTTPS.
+Upload the **built** site, never the repository files. The source `index.html` has unexpanded placeholders such as `<!-- @header -->` and loads `/src/main.js`; uploaded as-is, it shows as an unstyled white page of text.
+
+1. `npm run build`, then zip the **contents** of `dist/` (not the folder itself) with `.htaccess` included.
+2. In DirectAdmin, go to **File Manager** and open `domains/<domain>/public_html`. Delete the old site files there, but keep `.well-known/` and `cgi-bin/` if present.
+3. Upload the zip, extract it in `public_html`, then delete the zip. `index.html`, `assets/`, `photos/` and `.htaccess` must sit directly in `public_html`, not in a subfolder.
+4. Check:
+   - `https://auxonium.com` loads with styling.
    - `www` redirects to the bare domain.
    - The response headers include `Content-Security-Policy` and `Strict-Transport-Security`.
-4. Do not upload `server/`, `legacy/`, `node_modules/` or `.md` files. As a safeguard, `.htaccess` blocks them anyway.
+   - Hard-refresh (Ctrl+F5) if you still see the old page.
+5. Do not upload `server/`, `legacy/`, `src/`, `node_modules/` or `.md` files. As a safeguard, `.htaccess` blocks them anyway.
 
 ## Quote form (FormSubmit)
 

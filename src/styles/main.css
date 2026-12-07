@@ -370,10 +370,10 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .contact-grid { display: grid; gap: var(--space-7); }
 @media (min-width: 1000px) { .contact-grid { grid-template-columns: 5fr 7fr; gap: var(--space-9); } }
 .contact-lines { display: grid; border-top: 2px solid var(--graphite); }
-.contact-lines a, .contact-lines div { display: grid; grid-template-columns: 40px 1fr; gap: var(--space-3); align-items: center; padding: var(--space-4) 0; border-bottom: 1px solid var(--seam-strong); text-decoration: none; }
+.contact-lines > a, .contact-lines > div { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: var(--space-3); align-items: center; padding: var(--space-4) 0; border-bottom: 1px solid var(--seam-strong); text-decoration: none; }
 .contact-lines svg { width: 22px; height: 22px; color: var(--copper-ink); }
 .contact-lines span { display: block; font-size: .78rem; color: var(--graphite-3); font-family: var(--font-display); font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
-.contact-lines strong { font-family: var(--font-display); font-weight: 700; font-size: var(--step-1); }
+.contact-lines strong { min-width: 0; overflow-wrap: anywhere; font-family: var(--font-display); font-weight: 700; font-size: var(--step-1); }
 .contact-lines a:hover strong { color: var(--burgundy); }
 .form { display: grid; gap: var(--space-4); }
 .form .hp { position: absolute; inset-inline-start: 0; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

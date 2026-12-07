@@ -7,7 +7,7 @@ const root = resolve(import.meta.dirname, '..');
 const services = JSON.parse(readFileSync(resolve(root, 'content/services.json'), 'utf8'));
 
 export const SITE = {
-  url: 'https://auxonium.com',
+  url: 'https://www.auxonium.com',
   phone: '+971563536545',
   phoneDisplay: '+971 56 353 6545',
   wa: '971563536545',
@@ -32,27 +32,27 @@ export const PROJECTS = [
 // ---------- photography: royalty-free Pexels photos, self-hosted in public/photos (see PHOTO-CREDITS.md) ----------
 // Wide headers have -1800/-900 files (16:9); cards have -800/-480 files (4:3).
 const TRADE_PHOTO = {
-  it: { key: 'it-hero', alt: 'Open-plan office with workstations and ceiling services' },
+  it: { key: 'generated-it-hero', alt: 'Illustrative image of organised servers, network switches and patch panels adjoining an office' },
   ac: { key: 'ac-hero', alt: 'Technician testing a rooftop AC condenser' },
   electrical: { key: 'el-hero', alt: 'Distribution board with breakers and colour-coded wiring' },
   fitout: { key: 'fo-hero', alt: 'Finished open-plan office fit-out with joinery and linear lighting' },
 };
 const ITEM_PHOTO = {
-  'AX-IT-01': ['it-office', 'Office floor with workstations ready for IT setup'],
+  'AX-IT-01': ['generated-it-office', 'Illustrative image of office workstations beside a managed IT equipment rack'],
   'AX-IT-02': ['it-network', 'Fibre patch leads in a network rack'],
   'AX-IT-03': ['it-servers', 'Rows of server cabinets in a data room'],
-  'AX-IT-04': ['it-backup', 'External backup drive beside a laptop'],
+  'AX-IT-04': ['generated-it-backup', 'Illustrative image of technician checking a restore with NAS storage and backup drives'],
   'AX-IT-05': ['it-hardware', 'Technician working on computer hardware'],
-  'AX-IT-06': ['it-email', 'Laptop showing an email inbox'],
+  'AX-IT-06': ['generated-it-email', 'Illustrative image of administrator configuring business email at an office workstation'],
   'AX-IT-07': ['it-m365', 'Team working on laptops in a meeting'],
-  'AX-IT-08': ['it-azure', 'Close-up of a server front panel'],
-  'AX-IT-09': ['it-aws', 'Server rack with status lights'],
-  'AX-IT-10': ['it-hybrid', 'Network switch with patched cables'],
-  'AX-IT-11': ['it-cost', 'Laptop showing a usage chart'],
-  'AX-IT-12': ['it-n8n', 'Laptop showing a workflow dashboard'],
+  'AX-IT-08': ['generated-it-azure', 'Illustrative image of engineer managing server infrastructure with a laptop'],
+  'AX-IT-09': ['generated-it-aws', 'Illustrative image of technician inspecting servers in a data centre aisle'],
+  'AX-IT-10': ['generated-it-hybrid', 'Illustrative image of network engineer connecting office equipment to a managed switch'],
+  'AX-IT-11': ['generated-it-cost', 'Illustrative image of consultant and manager reviewing cloud resource costs'],
+  'AX-IT-12': ['generated-it-automation', 'Illustrative image of operations specialist working with workflow automation software'],
   'AX-IT-13': ['it-marketing', 'Team planning a campaign on a board'],
-  'AX-IT-14': ['it-security', 'Security monitoring screens'],
-  'AX-IT-15': ['it-soc', 'Operator watching monitoring screens'],
+  'AX-IT-14': ['generated-it-security', 'Illustrative image of security engineer reviewing endpoint protection and alerts'],
+  'AX-IT-15': ['generated-it-soc', 'Illustrative image of an analyst reviewing security incident and endpoint monitoring dashboards'],
   'AX-IT-16': ['it-cctv', 'Dome CCTV camera on a wall'],
   'AX-IT-17': ['it-access', 'Fingerprint access control reader beside a door'],
   'AX-IT-18': ['it-amc', 'Technician servicing a computer'],
@@ -94,8 +94,9 @@ const PROJECT_PHOTO = {
   'SHT-03': ['pj-elec', 'Electrician working on an industrial panel'],
   'SHT-04': ['pj-cloud', 'Server cabinets in a data centre'],
 };
-const wideImg = (key, alt, sizes, extra = 'loading="lazy"') => `<img src="/photos/${key}-1800.webp" srcset="/photos/${key}-900.webp 900w, /photos/${key}-1800.webp 1800w" sizes="${sizes}" width="1800" height="1013" alt="${esc(alt)}" ${extra} decoding="async">`;
-const cardImg = (key, alt, sizes) => `<img src="/photos/${key}-800.webp" srcset="/photos/${key}-480.webp 480w, /photos/${key}-800.webp 800w" sizes="${sizes}" width="800" height="600" alt="${esc(alt)}" loading="lazy" decoding="async">`;
+const photoExtension = key => key.startsWith('generated-') ? 'jpg' : 'webp';
+const wideImg = (key, alt, sizes, extra = 'loading="lazy"') => `<img src="/photos/${key}-1800.${photoExtension(key)}" srcset="/photos/${key}-900.${photoExtension(key)} 900w, /photos/${key}-1800.${photoExtension(key)} 1800w" sizes="${sizes}" width="1800" height="1013" alt="${esc(alt)}" ${extra} decoding="async">`;
+const cardImg = (key, alt, sizes) => key.startsWith('diagram-') ? `<img src="/illustrations/it-${key.slice(8)}.svg" width="800" height="600" alt="${esc(alt)}" loading="lazy" decoding="async">` : `<img src="/photos/${key}-800.${photoExtension(key)}" srcset="/photos/${key}-480.${photoExtension(key)} 480w, /photos/${key}-800.${photoExtension(key)} 800w" sizes="${sizes}" width="800" height="600" alt="${esc(alt)}" loading="lazy" decoding="async">`;
 
 export const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 export const wa = (text) => `https://wa.me/${SITE.wa}?text=${encodeURIComponent(text)}`;
@@ -138,7 +139,7 @@ export function header(active) {
           </div>
         </li>
         ${navLink('/portfolio-gallery.html', 'Projects', 'nav.projects')}
-        ${navLink('/#pricing', 'Pricing', 'nav.pricing')}
+        ${navLink('/#digital', 'Web & Apps', 'nav.digital')}
         ${navLink('/#book', 'Book a visit', 'nav.book')}
         ${navLink('/#contact', 'Contact', 'nav.contact')}
       </ul>
@@ -154,7 +155,7 @@ export function header(active) {
 <div class="sheet" id="menu-sheet" aria-label="Menu">
   ${TRADES.map((t) => `<a href="/${t.page}"><span data-i18n="trade.${t.key}">${t.name}</span><span class="code">${t.code}</span></a>`).join('')}
   <a href="/portfolio-gallery.html"><span data-i18n="nav.projects">Projects</span></a>
-  <a href="/#pricing"><span data-i18n="nav.pricing">Pricing</span></a>
+  <a href="/#digital"><span data-i18n="nav.digital">Websites &amp; Apps</span></a>
   <a href="/#book"><span data-i18n="nav.book">Book a visit</span></a>
   <a href="/#contact"><span data-i18n="nav.contact">Contact</span></a>
   <a class="btn btn--primary" href="${wa('Hi Auxonium, I would like to discuss a job.')}" target="_blank" rel="noopener">${icon('wa')}<span data-i18n="cta.whatsapp">WhatsApp us</span></a>
@@ -173,7 +174,7 @@ export function footer() {
       </div>
       <div>
         <h2 data-i18n="nav.services">Services</h2>
-        <ul>${TRADES.map((t) => `<li><a href="/${t.page}" data-i18n="trade.${t.key}">${t.name}</a></li>`).join('')}</ul>
+        <ul><li><a href="/#digital" data-i18n="nav.digital">Websites &amp; Apps</a></li>${TRADES.map((t) => `<li><a href="/${t.page}" data-i18n="trade.${t.key}">${t.name}</a></li>`).join('')}</ul>
       </div>
       <div>
         <h2 data-i18n="footer.company">Company</h2>
@@ -201,8 +202,9 @@ export function footer() {
 </footer>
 <div class="dock">
   <div class="dock__panel" id="dock-panel" role="region" aria-label="Start a WhatsApp chat">
-    <header><strong data-i18n="dock.title">Chat with Auxonium</strong><span data-i18n="dock.sub">Pick a trade and WhatsApp opens with your message ready.</span></header>
+    <header><strong data-i18n="dock.title">Chat with Auxonium</strong><span data-i18n="dock.sub">Choose a service and start a conversation on WhatsApp.</span></header>
     <ul>
+      <li><a href="${wa('Hi Auxonium, I would like to discuss a website or app project.')}" target="_blank" rel="noopener"><span data-i18n="nav.digital">Websites &amp; Apps</span>${icon('arrow', 'flip')}</a></li>
       ${TRADES.map((t) => `<li><a href="${wa(`Hi Auxonium, I need help with ${t.name}.`)}" target="_blank" rel="noopener"><span data-i18n="trade.${t.key}">${t.name}</span><span class="code">${t.code}</span></a></li>`).join('')}
       <li><a href="${wa('Hi Auxonium, I have an urgent call-out.')}" target="_blank" rel="noopener"><span data-i18n="dock.urgent">Urgent call-out</span>${icon('arrow', 'flip')}</a></li>
     </ul>
@@ -244,7 +246,7 @@ export function heroMosaic() {
     return `
   <li class="mosaic__tile">
     <a href="/${t.page}">
-      <img src="/photos/${key}-800.webp" srcset="/photos/${key}-480.webp 480w, /photos/${key}-800.webp 800w" sizes="(min-width: 900px) 28vw, 46vw" width="800" height="600" alt="${esc(alt)}"${i < 2 ? ' fetchpriority="high"' : ''} decoding="async">
+      <img src="/photos/${key}-800.${photoExtension(key)}" srcset="/photos/${key}-480.${photoExtension(key)} 480w, /photos/${key}-800.${photoExtension(key)} 800w" sizes="(min-width: 900px) 28vw, 46vw" width="800" height="600" alt="${esc(alt)}"${i < 2 ? ' fetchpriority="high"' : ''} decoding="async">
       <span class="mosaic__label"><span class="code">${t.code}</span><strong data-i18n="trade.${k}">${t.name}</strong></span>
     </a>
   </li>`;

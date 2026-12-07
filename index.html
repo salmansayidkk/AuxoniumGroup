@@ -1,43 +1,87 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
-<!-- @head {"title":"Auxonium | IT, AC, Electrical & Fit-out Contractor in the UAE","description":"One contractor for IT, AC, electrical and fit-out across all seven Emirates. 45+ projects delivered. WhatsApp Auxonium for a quote or a site visit.","path":"/"} -->
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"GeneralContractor","name":"Auxonium General Contracting LLC - S.P.C","alternateName":"Auxonium","url":"https://auxonium.com/","logo":"https://auxonium.com/logo.jpg","image":"https://auxonium.com/og-image.png","telephone":"+971563536545","email":"info@auxonium.com","address":{"@type":"PostalAddress","addressCountry":"AE"},"areaServed":["Dubai","Abu Dhabi","Sharjah","Ajman","Fujairah","Ras Al Khaimah","Umm Al Quwain"],"knowsAbout":["IT solutions","AC installation and maintenance","Electrical works","Interior fit-out"],"contactPoint":{"@type":"ContactPoint","telephone":"+971563536545","contactType":"customer service","availableLanguage":["English","Arabic"]}}</script>
+<!-- @head {"title":"Auxonium | IT, Digital, AC, Electrical & Fit-out in the UAE","description":"One partner for IT solutions, websites and apps, air conditioning, electrical works and interior fit-out across all seven Emirates.","path":"/"} -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"GeneralContractor","name":"Auxonium General Contracting LLC - S.P.C","alternateName":"Auxonium","url":"https://www.auxonium.com/","logo":"https://www.auxonium.com/logo.jpg","image":"https://www.auxonium.com/og-image.png","telephone":"+971563536545","email":"info@auxonium.com","address":{"@type":"PostalAddress","addressCountry":"AE"},"areaServed":["Dubai","Abu Dhabi","Sharjah","Ajman","Fujairah","Ras Al Khaimah","Umm Al Quwain"],"knowsAbout":["Website and app development","Workflow automation","IT solutions","AC installation and maintenance","Electrical works","Interior fit-out"],"contactPoint":{"@type":"ContactPoint","telephone":"+971563536545","contactType":"customer service","availableLanguage":["English","Arabic"]}}</script>
 <script type="module" src="/src/main.js"></script>
 </head>
-<body>
+<body class="home">
 <!-- @header -->
 <main id="main">
 
-  <section class="hero grid-seams" aria-labelledby="h-hero">
+  <section class="hero digital-hero all-services-hero" aria-labelledby="h-hero">
     <div class="wrap hero__grid">
       <div class="hero__copy">
-        <h1 id="h-hero" data-i18n="hero.title">Four trades. <em>One contractor.</em></h1>
-        <p class="lede" data-i18n="hero.lede">IT, AC, electrical and fit-out for offices, villas, shops and buildings across all seven Emirates. One team from survey to handover.</p>
+        <p class="eyebrow" data-i18n="digital.eyebrow">SPACES. TECHNOLOGY. EVERYTHING CONNECTED.</p>
+        <h1 id="h-hero" data-i18n="hero.title">Your space.<br>Your systems.<br><em>One partner.</em></h1>
+        <p class="lede" data-i18n="hero.lede">From the spaces you work in to the systems you rely on. IT, websites and apps, air conditioning, electrical and fit-out — brought together by Auxonium across the UAE.</p>
+        <nav class="hero-services" aria-label="Explore all our services">
+          <a href="/it-services.html" data-i18n="trade.it">IT Solutions</a>
+          <a href="#digital" data-i18n="nav.digital">Websites &amp; Apps</a>
+          <a href="/ac-services.html" data-i18n="hero.ac">Air Conditioning</a>
+          <a href="/electrical-services.html" data-i18n="trade.electrical">Electrical Works</a>
+          <a href="/fitout-services.html" data-i18n="trade.fitout">Fit-out</a>
+        </nav>
         <div class="hero__actions">
-          <a class="btn btn--primary" href="https://wa.me/971563536545?text=Hi%20Auxonium%2C%20I%20would%20like%20to%20discuss%20a%20job." target="_blank" rel="noopener" data-wa><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="cta.whatsapp">WhatsApp us</span></a>
-          <a class="btn btn--line" href="#contact"><span data-i18n="cta.requestQuote">Request a quote</span></a>
+          <a class="btn btn--primary" href="#contact"><span data-i18n="hero.cta">Tell us what you need</span><span aria-hidden="true">↗</span></a>
+          <a class="digital-link" href="#services" data-i18n="digital.explore">Explore our services ↓</a>
         </div>
-        <ul class="hero__facts">
-          <li><strong class="num">45+</strong> <span data-i18n="fact.projects">projects delivered</span></li>
-          <li><strong class="num">7</strong> <span data-i18n="fact.emirates">Emirates covered</span></li>
-          <li><strong class="num">24/7</strong> <span data-i18n="fact.emergency">emergency call-outs</span></li>
-        </ul>
+        <p class="hero-note" data-i18n="digital.location">Based in the UAE. Built around your business.</p>
       </div>
-
-      <!-- @heroMosaic -->
+      <figure class="all-services-visual office-portrait" data-office-portrait>
+        <div class="showcase__label"><span data-i18n="hero.visualLabel">EVERY DETAIL. WORKING TOGETHER.</span><span aria-hidden="true">↗</span></div>
+        <div class="office-portrait__stage">
+          <img src="/photos/auxonium-connected-workspace.jpg" width="1448" height="1086" alt="Architectural illustration of an integrated office with glass meeting rooms, IT servers, website and app screens, air-conditioning ducts and electrical infrastructure." fetchpriority="high" decoding="async">
+        </div>
+        <button class="btn btn--ghost-night office-explore" type="button" data-open-office aria-haspopup="dialog"><span data-i18n="explorer.open">Explore the interactive 3D concept</span><span aria-hidden="true">↗</span></button>
+        <figcaption data-i18n="hero.caption">One connected vision — an illustration of our expertise.</figcaption>
+      </figure>
     </div>
+    <div class="wrap credibility"><span><strong>45+</strong> projects across our services</span><span><strong>7</strong> Emirates covered</span><span>Connected expertise.<br><strong>Practical delivery.</strong></span><a href="#projects">Explore our experience <span aria-hidden="true">↗</span></a></div>
   </section>
 
   <section class="section" id="services" aria-labelledby="h-services">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="h-services" data-i18n="services.title">Choose your trade</h2>
-        <p data-i18n="services.lede">Each service has its own specialists and its own standard, under one contract and one point of contact.</p>
+        <h2 id="h-services" data-i18n="services.title">Expertise that brings it all together.</h2>
+        <p data-i18n="services.lede">For the spaces you use every day: IT infrastructure, cooling, electrical and interiors, across all seven Emirates.</p>
       </div>
       <!-- @plates -->
     </div>
   </section>
+
+  <section class="section digital-services" id="digital" aria-labelledby="h-digital">
+    <div class="wrap">
+      <div class="digital-heading"><div><p class="eyebrow">DESIGNED FOR YOUR NEXT MOVE</p><h2 id="h-digital" data-i18n="digital.title">Look exceptional.<br>Work smarter.</h2></div><p>Your digital presence should do more than look good. It should make your offer clear, help customers take the next step and make everyday work simpler.</p></div>
+      <div class="digital-cards">
+        <a class="digital-card" href="/?service=Websites%20%26%20Apps&amp;type=Business%20website#contact"><span class="card-number">01 / WEBSITES <span>↗</span></span><div class="card-art art-web" aria-hidden="true"><div><span>YOUR BRAND.</span><b>Impossible<br>to overlook.</b><i>Explore →</i></div><span class="art-cursor">↖</span></div><h3>A first impression<br>that stays.</h3><p>Distinctive business websites, online stores and landing pages built around your customers.</p><span class="card-tags">Web design · E-commerce · Responsive development</span><span class="card-cta">Discuss your website ↗</span></a>
+        <a class="digital-card" href="/?service=Websites%20%26%20Apps&amp;type=Web%20or%20mobile%20app#contact"><span class="card-number">02 / APPLICATIONS <span>↗</span></span><div class="card-art art-app" aria-hidden="true"><div><span>YOUR DAY, SIMPLIFIED</span><b>Everything.<br>In reach.</b><i>✓ Projects &nbsp; → People</i><i>↗ Insights &nbsp; + More</i></div></div><h3>A better way<br>to get things done.</h3><p>Web and mobile apps, customer portals and internal tools shaped around the way you work.</p><span class="card-tags">UX/UI · Business apps · Customer portals</span><span class="card-cta">Explore your app idea ↗</span></a>
+        <a class="digital-card" href="/?service=Websites%20%26%20Apps&amp;type=Automation%20%26%20integrations#contact"><span class="card-number">03 / AUTOMATION <span>↗</span></span><div class="card-art art-flow" aria-hidden="true"><span>Enquiry received</span><i>↓</i><span>Systems connected</span><i>↓</i><span>Next step, ready <b>✓</b></span></div><h3>Less repetition.<br>More possibility.</h3><p>Connect your tools and streamline repetitive tasks with workflows that support your team.</p><span class="card-tags">Workflow automation · APIs · Integrations</span><span class="card-cta">Connect your workflow ↗</span></a>
+      </div>
+      <div class="digital-demo"><div><p class="eyebrow">EXPLORE THE DIGITAL POSSIBILITIES</p><h3>Designed to make<br>an impression.</h3><p>Explore a few directions for your next website, app or connected workflow.</p></div>      <div class="showcase" aria-label="Interactive digital design concepts">
+        <div class="showcase__label"><span>THE POSSIBILITIES, IN VIEW</span><span aria-hidden="true">↗</span></div>
+        <div class="concept-browser" id="concept-view" data-concept="website" aria-live="polite">
+          <div class="browser-bar"><span class="browser-dots" aria-hidden="true">● ● ●</span><span>your next big idea</span><span aria-hidden="true">↗</span></div>
+          <div class="concept-screen" data-screen="website">
+            <div class="concept-nav"><b>FORMA<span>®</span></b><span>Spaces for a better everyday</span></div>
+            <div class="concept-editorial"><div><span class="mini-label">A DIFFERENT PERSPECTIVE</span><h2>Space to<br>think bigger.</h2><span class="concept-pill">Discover the collection ↗</span></div><img src="/photos/fo-glass-480.webp" width="480" height="360" alt="Glass-walled contemporary office in a sample website concept" loading="lazy"></div>
+            <div class="concept-bottom"><span>Thoughtful design. Lasting impressions.</span><span>01 — 03</span></div>
+          </div>
+          <div class="concept-screen concept-app" data-screen="app" hidden>
+            <div class="concept-nav"><b>DAYLIGHT</b><span>Your workspace, connected</span></div>
+            <div class="app-layout"><div><span class="mini-label">LESS ADMIN. MORE MOMENTUM.</span><h2>One place.<br>Every next step.</h2><p>A clearer way to manage your day.</p></div><div class="app-phone"><span class="phone-notch"></span><small>MONDAY, 09:41</small><h3>Hello, Alex.</h3><p>Let’s make things happen.</p><div class="app-task"><span>01</span><b>Review your brief</b><i>✓</i></div><div class="app-task"><span>02</span><b>Explore the design</b><i>→</i></div><div class="app-task"><span>03</span><b>Plan your launch</b><i>→</i></div><span class="phone-action">Your workspace +</span></div></div>
+          </div>
+          <div class="concept-screen concept-flow" data-screen="automation" hidden>
+            <div class="concept-nav"><b>CONNECTED</b><span>Make room for better work</span></div>
+            <span class="mini-label">YOUR TOOLS. WORKING TOGETHER.</span><h2>Goodbye, busywork.<br>Hello, flow.</h2><div class="flow-path"><div><span>01</span><b>New enquiry</b><small>Capture the details</small></div><i>→</i><div><span>02</span><b>Organise</b><small>Update your CRM</small></div><i>→</i><div><span>03</span><b>Follow up</b><small>Keep things moving</small></div></div>
+          </div>
+        </div>
+        <div class="concept-controls" role="group" aria-label="Choose a design concept"><button type="button" data-concept-button="website" aria-pressed="true" aria-controls="concept-view">01 / Website</button><button type="button" data-concept-button="app" aria-pressed="false" aria-controls="concept-view">02 / App</button><button type="button" data-concept-button="automation" aria-pressed="false" aria-controls="concept-view">03 / Automation</button></div>
+        <p class="concept-caption">Illustrative design concepts · imagine what we could build for you</p>
+      </div></div>
+    </div>
+  </section>
+  <section class="section build-process" aria-labelledby="h-process"><div class="wrap"><div class="digital-heading"><div><p class="eyebrow">FROM THE FIRST CONVERSATION</p><h2 id="h-process">Big ideas.<br>Clear next steps.</h2></div><p>You don’t need a technical brief to begin. Tell us what you want to achieve, and we’ll help define the right solution.</p></div><ol class="process-grid"><li><span>01</span><h3>Understand</h3><p>Your business, your customers and the problem worth solving.</p></li><li><span>02</span><h3>Design</h3><p>A clear direction you can see and review before development.</p></li><li><span>03</span><h3>Build & refine</h3><p>Bring it to life, with feedback and checks across screen sizes.</p></li><li><span>04</span><h3>Launch</h3><p>Agree the handover, hosting and support your project needs.</p></li></ol><a class="digital-link" href="/?service=Websites%20%26%20Apps#contact">Tell us what you have in mind ↗</a></div></section>
 
   <section class="section section--bands" aria-labelledby="h-onsite">
     <div class="wrap">
@@ -55,7 +99,7 @@
         <h2 id="h-standards" data-i18n="standards.title">How every job is run</h2>
       </div>
       <div class="spec-table">
-        <div class="spec-row" data-reveal><span class="code">AX-S1</span><h3>Certified professionals</h3><p>Licensed technicians and engineers, trained for the trade they work in.</p></div>
+        <div class="spec-row" data-reveal><span class="code">AX-S1</span><h3>A scope you understand</h3><p>Agree the requirements, deliverables and responsibilities before work begins.</p></div>
         <div class="spec-row" data-reveal><span class="code">AX-S2</span><h3>Quality assurance</h3><p>Genuine parts, warranty-backed work and documented quality checks at handover.</p></div>
         <div class="spec-row" data-reveal><span class="code">AX-S3</span><h3>Rapid response</h3><p>Coverage in every Emirate, fast response times and 24/7 emergency call-outs.</p></div>
         <div class="spec-row" data-reveal><span class="code">AX-S4</span><h3>One point of contact</h3><p>One team coordinates IT, AC, electrical and fit-out, so no trade waits on another.</p></div>
@@ -181,18 +225,19 @@
     </div>
   </section>
 
+  <section class="section project-faq" aria-labelledby="h-faq"><div class="wrap faq-grid"><div><p class="eyebrow">A FEW USEFUL ANSWERS</p><h2 id="h-faq">Before we begin.</h2></div><div><details><summary>Can you redesign our existing website?</summary><p>Yes. Share your current website and what isn’t working for you. We can discuss the design, content, customer journey and functionality that need attention.</p></details><details><summary>How much will a website or app cost?</summary><p>Digital projects are quoted to scope. The pages, features, integrations and content all affect the work involved. Tell us what you have in mind so we can put together a relevant proposal. The IT packages above cover infrastructure services, not website or app development.</p></details><details><summary>We have an idea, but no technical brief. Can we start?</summary><p>Absolutely. Start with the problem you want to solve and who you want to help. We’ll use that conversation to define the features and next steps.</p></details><details><summary>What happens after launch?</summary><p>We’ll agree the hosting, handover, maintenance and support requirements as part of your proposal, so you know what is included.</p></details></div></div></section>
   <section class="section" id="contact" aria-labelledby="h-contact" style="border-top:1px solid var(--seam)">
     <div class="wrap contact-grid">
       <div>
         <div class="section-head" style="margin-bottom:var(--space-6)">
-          <h2 id="h-contact" data-i18n="contact.title">Tell us about the job</h2>
-          <p data-i18n="contact.lede">We reply within 2 hours during business hours. For anything urgent, WhatsApp or call.</p>
+          <h2 id="h-contact" data-i18n="contact.title">Let’s build your next chapter.</h2>
+          <p data-i18n="contact.lede">Tell us about your idea, your business and what success looks like. Prefer a conversation? WhatsApp or call us directly.</p>
         </div>
         <div class="contact-lines">
-          <a href="https://wa.me/971563536545" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><div><span>WhatsApp</span><strong class="num" dir="ltr">+971 56 353 6545</strong></div></a>
-          <a href="tel:+971563536545"><svg aria-hidden="true"><use href="#i-phone"/></svg><div><span>Phone</span><strong class="num" dir="ltr">+971 56 353 6545</strong></div></a>
-          <a href="mailto:info@auxonium.com"><svg aria-hidden="true"><use href="#i-mail"/></svg><div><span>Email</span><strong>info@auxonium.com</strong></div></a>
-          <div><svg aria-hidden="true"><use href="#i-pin"/></svg><div><span>Coverage</span><strong>All seven Emirates</strong></div></div>
+          <a href="https://wa.me/971563536545" target="_blank" rel="noopener" aria-label="WhatsApp +971 56 353 6545"><svg aria-hidden="true"><use href="#i-wa"/></svg><strong class="num" dir="ltr">+971 56 353 6545</strong></a>
+          <a href="tel:+971563536545" aria-label="Call +971 56 353 6545"><svg aria-hidden="true"><use href="#i-phone"/></svg><strong class="num" dir="ltr">+971 56 353 6545</strong></a>
+          <a href="mailto:info@auxonium.com" aria-label="Email info@auxonium.com"><svg aria-hidden="true"><use href="#i-mail"/></svg><strong>info@auxonium.com</strong></a>
+          <div><svg aria-hidden="true"><use href="#i-pin"/></svg><strong>All seven Emirates</strong></div>
         </div>
       </div>
 
@@ -202,7 +247,7 @@
           <input type="hidden" name="_subject" value="New enquiry from auxonium.com">
           <input type="hidden" name="_template" value="table">
           <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="_next" value="https://auxonium.com/thank-you.html">
+          <input type="hidden" name="_next" value="https://www.auxonium.com/thank-you.html">
           <input type="hidden" name="_replyto" value="">
           <div class="hp" aria-hidden="true"><label for="hp-field">Leave this empty</label><input id="hp-field" type="text" name="_honey" tabindex="-1" autocomplete="off"></div>
           <div class="row-2">
@@ -213,12 +258,12 @@
           <div class="row-2">
             <div class="field"><label for="f-service">Service</label>
               <select class="select" id="f-service" name="service" required>
-                <option value="">Select a service</option><option>IT Solutions</option><option>AC Mechanics</option><option>Electrical Works</option><option>Fit-out</option>
+                <option value="">Select a service</option><option>Websites &amp; Apps</option><option>IT Solutions</option><option>AC Mechanics</option><option>Electrical Works</option><option>Fit-out</option>
               </select><span class="error" id="f-service-err"></span></div>
             <div class="field"><label for="f-sub">Specific service</label>
               <select class="select" id="f-sub" name="sub_service" disabled><option value="">Choose a service first</option></select></div>
           </div>
-          <div class="field"><label for="f-msg">Project details</label><textarea class="textarea" id="f-msg" name="message" maxlength="2000" placeholder="Site, size, timing, anything we should know"></textarea></div>
+          <div class="field"><label for="f-msg">Project details</label><textarea class="textarea" id="f-msg" name="message" maxlength="2000" placeholder="What would you like to build or improve? Share your goals, timing and budget if you have one."></textarea></div>
           <div class="form__foot">
             <p>Sent by email to info@auxonium.com. We use your details only to reply.</p>
             <button class="btn btn--primary" type="submit"><span data-i18n="form.send">Send request</span><svg class="flip" aria-hidden="true"><use href="#i-arrow"/></svg></button>
@@ -229,6 +274,23 @@
   </section>
 
 </main>
+
+<dialog class="office-dialog" id="office-explorer" aria-labelledby="explorer-title">
+  <div class="office-dialog__head"><div><p class="eyebrow" data-i18n="explorer.eyebrow">AUXONIUM / INTERACTIVE CONCEPT</p><h2 id="explorer-title" data-i18n="explorer.title">Explore the connected office.</h2></div><button type="button" class="office-dialog__close" data-close-office aria-label="Close 3D explorer">×</button></div>
+  <p class="office-dialog__intro" data-i18n="explorer.intro">An interactive interpretation of our services. Drag to rotate, scroll or pinch to zoom.</p>
+  <div data-office-model data-model-ready="false" data-model-state="loading">
+    <div class="model-views" role="group" aria-label="Office model views"><button type="button" data-model-view="office" aria-pressed="true" data-i18n="model.office">Office view</button><button type="button" data-model-view="systems" aria-pressed="false" data-i18n="model.systems">Infrastructure view</button></div>
+    <div class="model-stage"><div class="model-loading" role="status"><span data-i18n="model.loading">Preparing your interactive office…</span></div><img class="model-fallback" src="/photos/auxonium-connected-workspace.jpg" width="1448" height="1086" alt="Illustration of a connected office and its infrastructure" loading="lazy"></div>
+    <div class="model-controls" role="group" aria-label="3D model controls">
+      <button type="button" data-model-left aria-label="Rotate model left">↶</button><button type="button" data-model-zoom-in aria-label="Zoom in">+</button><button type="button" data-model-zoom-out aria-label="Zoom out">−</button>
+      <button type="button" data-model-motion aria-pressed="false"><span data-i18n="model.play">Play motion</span></button><button type="button" data-model-reset><span data-i18n="model.reset">Reset view</span></button><button type="button" data-model-right aria-label="Rotate model right">↷</button>
+    </div>
+    <p class="model-help" id="model-help" data-i18n="explorer.help">Drag to rotate · scroll or pinch to zoom · arrow keys to rotate · + / − to zoom</p>
+    <div class="model-filter" role="group" aria-label="Explore the model by service">
+      <button type="button" data-model-service="all" aria-pressed="true" data-i18n="model.all">All services</button><button type="button" data-model-service="it" aria-pressed="false" data-i18n="trade.it">IT Solutions</button><button type="button" data-model-service="digital" aria-pressed="false" data-i18n="nav.digital">Websites &amp; Apps</button><button type="button" data-model-service="ac" aria-pressed="false" data-i18n="hero.ac">Air Conditioning</button><button type="button" data-model-service="electrical" aria-pressed="false" data-i18n="trade.electrical">Electrical Works</button><button type="button" data-model-service="fitout" aria-pressed="false" data-i18n="trade.fitout">Fit-out</button>
+    </div><p class="model-status" aria-live="polite">All five services, one connected space.</p><p class="model-static-caption" data-i18n="model.fallback">3D is unavailable on this device. Showing an illustrative image instead.</p>
+  </div>
+</dialog>
 <!-- @footer -->
 </body>
 </html>

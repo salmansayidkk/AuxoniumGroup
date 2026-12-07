@@ -1,7 +1,9 @@
 {
   "detector": {
     "ignoreRules": [],
-    "ignoreFiles": [],
+    "ignoreFiles": [
+      "legacy/**"
+    ],
     "ignoreValues": [
       {
         "rule": "flat-type-hierarchy",

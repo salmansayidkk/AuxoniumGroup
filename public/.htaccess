@@ -2,15 +2,17 @@
 Options -Indexes
 ServerSignature Off
 DirectoryIndex index.html
+AddDefaultCharset UTF-8
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
-  # HTTPS first, then the canonical bare domain
+  # HTTPS first, then the canonical www host. The hosting panel also redirects the bare
+  # domain to www, so never point these rules the other way (that creates a redirect loop).
   RewriteCond %{HTTPS} !=on
   RewriteCond %{HTTP:X-Forwarded-Proto} !https
-  RewriteRule ^ https://auxonium.com%{REQUEST_URI} [L,R=301]
-  RewriteCond %{HTTP_HOST} ^www\.auxonium\.com$ [NC]
-  RewriteRule ^ https://auxonium.com%{REQUEST_URI} [L,R=301]
+  RewriteRule ^ https://www.auxonium.com%{REQUEST_URI} [L,R=301]
+  RewriteCond %{HTTP_HOST} ^auxonium\.com$ [NC]
+  RewriteRule ^ https://www.auxonium.com%{REQUEST_URI} [L,R=301]
   # never serve dotfiles (except .well-known), sources, notes or server code if they are uploaded by mistake
   RewriteRule (^|/)\.(?!well-known/) - [F]
   RewriteRule (^|/)(server|node_modules|src|build|content)(/|$) - [F]
