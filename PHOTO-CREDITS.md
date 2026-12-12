@@ -63,3 +63,27 @@ Before replacing a photo, keep the same file names and sizes (`-1800`/`-900` for
 ## Photographic replacements
 
 The eight IT service diagrams have been replaced by generated photographic illustrations: `generated-it-{backup,email,azure,aws,hybrid,cost,automation,security}-*.jpg`. These represent service scenarios, not actual Auxonium staff, projects, vendor facilities, or product screenshots. Diagram source files are retained but no longer displayed.
+
+## AC, electrical and fit-out imagery — Higgsfield, December 2026
+
+AI-generated with Higgsfield. These are illustrative images of each trade, not photographs of an Auxonium job, staff member or client site.
+
+| File key | Used for | Notes |
+|---|---|---|
+| `generated-ac-hero` | AC trade header (service page and home band) | Rooftop condensers with a technician. Manufacturer logos on the units were blurred. |
+| `generated-ac-card` | AC plate on the home page | 4:3 crop of the same image. |
+| `generated-el-hero` | Electrical trade header | Main distribution board with a voltage tester. Cropped to drop a cut-off door label and an edge artefact. |
+| `generated-el-card` | Electrical plate on the home page | 4:3 crop of the same image. |
+| `generated-fo-hero` | Fit-out trade header | Office reception with glass partitions and fluted joinery. |
+| `generated-fo-card` | Fit-out plate on the home page | 4:3 crop of the same image. |
+
+The stock files these replaced (`ac-hero`, `el-hero`, `fo-hero`, `ac-maint`, `el-lighting`, `fo-floor`) are kept; `ac-maint`, `el-lighting` and `fo-floor` are still used on their service items.
+
+## Home hero — Higgsfield, December 2026
+
+| File key | Used for | Notes |
+|---|---|---|
+| `generated-home-hero` (`-2560`, `-1800`, `-900`) | Full-width home hero background | AI-generated with Higgsfield: an executive office at night over the Dubai skyline. Illustrative, not an Auxonium job or client site. The garbled text on the desk monitor and on two skyline building signs was softened with a blur. |
+| `generated-home-hero-mobile-900` | Home hero on phones (4:5) | Crop of the same image, centred on the desk and the skyline. |
+
+The architectural cutaway (`auxonium-connected-workspace.jpg`) left the hero; it remains as the still fallback inside the interactive 3D concept dialog. An alternative hero candidate (a lit office corridor with a server room and meeting table) is kept outside the repo in `higgsfield-raw/hero-a.png`.

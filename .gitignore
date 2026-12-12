@@ -10,3 +10,4 @@ server/.env
 desktop.ini
 !server/.env.example
 *.zip
+higgsfield-raw/
