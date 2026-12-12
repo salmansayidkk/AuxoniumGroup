@@ -654,7 +654,11 @@
       "title": "Scalability",
       "desc": "Handle growing workloads effortlessly with automated scaling solutions."
      }
-    ]
+    ],
+    "link": {
+     "href": "/automation-services.html",
+     "label": "See all automation and AI agent services"
+    }
    },
    {
     "title": "Security & SOC Services",
@@ -787,6 +791,276 @@
   "cta": {
    "title": "Have an IT job in mind?",
    "desc": "Whether you need cloud migration, security services, SOC monitoring, or ongoing IT support, we're here to help."
+  }
+ },
+ "automation": {
+  "key": "automation",
+  "code": "AX-AU",
+  "name": "Automation & AI Agents",
+  "page": "automation-services.html",
+  "material": "Workflow canvas",
+  "seo": "Automation & AI Agents in the UAE | n8n, Hermes, CRM Workflows | Auxonium",
+  "seodesc": "Workflow automation with n8n, custom AI agents, Hermes agents, CRM workflows and custom business software, designed, built and supported by Auxonium across the UAE.",
+  "title": "Automation and AI agents for your business",
+  "intro": "We connect the tools you already use, build AI agents that handle the repetitive work, and set up CRM workflows so no enquiry or follow-up slips through. Every system is shaped around how your business actually runs.",
+  "servicesTitle": "Automation and AI services",
+  "servicesDesc": "",
+  "whyTitle": "Why Choose Auxonium for Automation & AI Agents",
+  "groups": [
+   {
+    "title": "Workflow Automation",
+    "desc": "Repetitive work handled by workflows that run on their own, built with n8n and connected to the tools your team already uses.",
+    "items": [
+     {
+      "code": "AX-AU-01",
+      "title": "Workflow automation with n8n",
+      "desc": "We design, build and host n8n workflows that move data between your systems, trigger the next step automatically and alert your team only when a person is needed.",
+      "label": "Typical workflows",
+      "list": [
+       "New enquiry to CRM, team alert and reply",
+       "Data sync between apps, sheets and databases",
+       "Scheduled reports generated and sent",
+       "Customer onboarding and welcome sequences",
+       "Approval flows with email or chat sign-off",
+       "Employee onboarding and offboarding checklists",
+       "File collection, renaming and filing",
+       "Monitoring and alerting when something fails",
+       "Self-hosted or cloud n8n setup",
+       "Documentation of every workflow we build"
+      ]
+     },
+     {
+      "code": "AX-AU-02",
+      "title": "System integrations and APIs",
+      "desc": "When two systems should talk but do not, we connect them through their APIs, webhooks or a small custom service, so information is entered once and appears everywhere it is needed.",
+      "label": "Integration work",
+      "list": [
+       "REST and webhook integrations",
+       "Accounting, CRM, e-commerce and helpdesk connections",
+       "Google Workspace and Microsoft 365 automation",
+       "WhatsApp, email and messaging channels",
+       "Custom API endpoints for your own systems",
+       "Secure credential handling and access control"
+      ]
+     },
+     {
+      "code": "AX-AU-03",
+      "title": "Document and data processing",
+      "desc": "Invoices, forms, quotations and emails read and sorted automatically, with AI extracting the details and a person reviewing anything uncertain.",
+      "label": "What we automate",
+      "list": [
+       "Invoice and receipt data extraction",
+       "Form and PDF processing",
+       "Email sorting, tagging and routing",
+       "Quotation and proposal generation",
+       "Data cleaning and enrichment",
+       "Human review queue for exceptions"
+      ]
+     }
+    ],
+    "notes": [
+     {
+      "title": "Time back",
+      "desc": "Hours of copying, pasting and chasing handed to workflows that run day and night."
+     },
+     {
+      "title": "Fewer errors",
+      "desc": "Information entered once, then passed on exactly, without retyping."
+     },
+     {
+      "title": "Visible",
+      "desc": "Every run is logged, so you can see what happened and when."
+     }
+    ]
+   },
+   {
+    "title": "AI Agents",
+    "desc": "AI agents that understand requests, look things up and take action within the limits you set, from customer-facing assistants to agents that run tasks for your team.",
+    "items": [
+     {
+      "code": "AX-AU-04",
+      "title": "Custom AI agents",
+      "desc": "Agents built for your business, whatever you do. We define what the agent may do, connect it to your tools and data, and test it on your real scenarios before it goes live.",
+      "label": "What a custom agent can do",
+      "list": [
+       "Answer questions from your own documents and policies",
+       "Qualify enquiries and book appointments",
+       "Draft replies, quotations and summaries for review",
+       "Look up orders, stock or job status in your systems",
+       "Create and update records in your CRM",
+       "Hand over to a person when a request needs one",
+       "Work in English and Arabic",
+       "Choice of AI model to suit cost and privacy",
+       "Approval steps before sensitive actions",
+       "Logs of every conversation and action"
+      ]
+     },
+     {
+      "code": "AX-AU-05",
+      "title": "Hermes agents",
+      "desc": "We deploy and configure Hermes Agent, the open-source agent from Nous Research, as a long-running assistant for your team. It remembers context between conversations, builds up reusable skills and can run scheduled work on its own.",
+      "label": "Hermes setup",
+      "list": [
+       "Deployment on your own server or private cloud",
+       "Persistent memory kept under your control",
+       "Reusable skills tailored to your processes",
+       "Scheduled tasks with results delivered to chat or email",
+       "Messaging access through your team channels",
+       "Choice of AI model provider",
+       "Tool and permission limits set per task",
+       "Ongoing tuning as your needs change"
+      ]
+     },
+     {
+      "code": "AX-AU-06",
+      "title": "Assistants on WhatsApp, web and email",
+      "desc": "An AI assistant on the channels your customers already use, answering common questions at any hour and passing qualified enquiries to your team with the details already collected.",
+      "label": "Channels",
+      "list": [
+       "WhatsApp Business assistants",
+       "Website chat assistants",
+       "Email triage and draft replies",
+       "Lead capture with structured hand-off",
+       "Opening hours and escalation rules",
+       "Conversation history saved to your CRM"
+      ]
+     }
+    ],
+    "notes": [
+     {
+      "title": "Your rules",
+      "desc": "Each agent works within the actions, data and limits you approve."
+     },
+     {
+      "title": "People in the loop",
+      "desc": "Sensitive steps wait for a person to approve them."
+     },
+     {
+      "title": "Your data",
+      "desc": "Self-hosted options keep conversations and memory on infrastructure you control."
+     }
+    ]
+   },
+   {
+    "title": "CRM & Sales Workflows",
+    "desc": "A CRM your team actually uses, with every lead captured, assigned and followed up automatically.",
+    "items": [
+     {
+      "code": "AX-AU-07",
+      "title": "CRM setup and automation",
+      "desc": "We set up or tidy your CRM, shape the pipeline around your sales process and automate the routine updates, so the data stays accurate without extra admin.",
+      "label": "CRM work",
+      "list": [
+       "Pipeline and stage design",
+       "Data import, clean-up and de-duplication",
+       "Automatic record creation from forms, calls and chats",
+       "Task reminders and follow-up sequences",
+       "Quotes, invoices and documents from CRM data",
+       "Dashboards for pipeline, sources and conversion",
+       "Integration with email, calendar and accounting",
+       "Team training and written guides"
+      ]
+     },
+     {
+      "code": "AX-AU-08",
+      "title": "Lead capture, routing and follow-up",
+      "desc": "Every enquiry from your website, WhatsApp, social media or email lands in one place, goes to the right person and gets a timely follow-up.",
+      "label": "Lead workflows",
+      "list": [
+       "Unified inbox for all lead sources",
+       "Lead scoring and qualification",
+       "Round-robin or rule-based assignment",
+       "Instant acknowledgement messages",
+       "Follow-up reminders and escalation",
+       "Lost-lead and win-back sequences"
+      ]
+     },
+     {
+      "code": "AX-AU-09",
+      "title": "Marketing automation",
+      "desc": "Campaigns that respond to what customers do: segmented email and messaging, scheduled content and reporting that shows what is working.",
+      "label": "Marketing workflows",
+      "list": [
+       "Email and messaging sequences with dynamic content",
+       "Customer segmentation",
+       "Social media content scheduling",
+       "Campaign and source tracking",
+       "Review and feedback requests",
+       "Performance reports delivered on schedule"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Custom Software",
+    "desc": "When off-the-shelf tools do not fit, we build software around your process: internal tools, portals and dashboards that connect to your automations.",
+    "items": [
+     {
+      "code": "AX-AU-10",
+      "title": "Internal tools and dashboards",
+      "desc": "Simple, focused tools for the jobs spreadsheets struggle with: tracking work, managing requests and seeing the numbers that matter in one place.",
+      "label": "Examples of what we build",
+      "list": [
+       "Job, task and request trackers",
+       "Operations and sales dashboards",
+       "Inventory and asset registers",
+       "Staff scheduling and timesheets",
+       "Admin panels for your data",
+       "Role-based access for your team"
+      ]
+     },
+     {
+      "code": "AX-AU-11",
+      "title": "Customer portals and booking systems",
+      "desc": "Give customers a place to book, track and self-serve, connected to the systems your team works in.",
+      "label": "Portal features",
+      "list": [
+       "Online booking and scheduling",
+       "Request and ticket tracking",
+       "Quotation and document sharing",
+       "Payment links and status updates",
+       "WhatsApp and email notifications",
+       "Mobile-friendly web apps"
+      ]
+     },
+     {
+      "code": "AX-AU-12",
+      "title": "Support, hosting and monitoring",
+      "desc": "Automations and agents need looking after. We host, monitor and update what we build, and adjust it as your business changes.",
+      "label": "Ongoing care",
+      "list": [
+       "Managed hosting for n8n, agents and apps",
+       "Failure alerts and quick fixes",
+       "Regular updates and security patches",
+       "Usage and cost reporting",
+       "Changes and new workflows on request",
+       "Documentation kept up to date"
+      ]
+     }
+    ]
+   }
+  ],
+  "standards": [
+   {
+    "title": "Start with the process",
+    "desc": "We map how the work happens today before choosing tools, and automate the steps that pay back first."
+   },
+   {
+    "title": "Built on your accounts",
+    "desc": "Workflows, agents and data sit in accounts and infrastructure you own, with credentials stored securely."
+   },
+   {
+    "title": "Tested on real cases",
+    "desc": "Every workflow and agent is tested on your real examples, including the awkward ones, before it goes live."
+   },
+   {
+    "title": "Documented handover",
+    "desc": "You receive clear documentation of what was built, how it runs and how to change it."
+   }
+  ],
+  "cta": {
+   "title": "What could run itself in your business?",
+   "desc": "Tell us about the task your team repeats most. We will suggest what to automate first and how."
   }
  }
 }

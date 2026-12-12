@@ -22,6 +22,11 @@ export const TRADES = [
   { key: 'fitout', code: 'AX-FO', name: 'Fit-out', page: 'fitout-services.html', blurb: 'Design to handover for offices, retail, F&B and homes.', points: ['Interior design and space planning', 'Gypsum ceilings and bulkheads', 'Glass and partition systems', 'Flooring, joinery and painting'], material: 'Gypsum tile and fluted glass' },
 ];
 
+// Automation & AI agents: a service page of its own, kept out of TRADES so the four-trade
+// strip, bands and counts on the home page stay as they are.
+export const AUTOMATION = { key: 'automation', code: 'AX-AU', name: 'Automation & AI Agents', page: 'automation-services.html', blurb: 'n8n workflows, custom AI agents, Hermes agents, CRM workflows and custom software.' };
+const SERVICE_PAGES = [...TRADES, AUTOMATION];
+
 export const PROJECTS = [
   { code: 'SHT-01', trade: 'it', tradeName: 'IT Solutions', title: 'Office IT setup', place: 'Business Bay, Dubai', summary: 'Complete network infrastructure for a working office.', scope: ['50+ workstations deployed', 'Servers configured', 'CCTV installed', 'Network infrastructure end to end'] },
   { code: 'SHT-02', trade: 'ac', tradeName: 'AC Mechanics', title: 'Central AC installation', place: 'Al Ain', summary: '120 TR VRF system for an eight-floor commercial building.', scope: ['120 TR cooling capacity', 'VRF system', 'Eight floors served', 'Commercial building'] },
@@ -120,7 +125,7 @@ export { icon };
 
 // ---------- header ----------
 export function header(active) {
-  const isSvc = TRADES.some((t) => t.page === active);
+  const isSvc = SERVICE_PAGES.some((t) => t.page === active);
   const navLink = (href, label, key) => `<li><a class="nav__link" href="${href}" data-i18n="${key}"${href === active ? ' aria-current="page"' : ''}>${label}</a></li>`;
   return `${sprite}
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -135,7 +140,7 @@ export function header(active) {
         <li class="nav__drop">
           <button class="nav__trigger" type="button" aria-expanded="false" aria-controls="svc-panel"${isSvc ? ' data-current="true"' : ''}><span data-i18n="nav.services">Services</span>${icon('down')}</button>
           <div class="nav__panel" id="svc-panel">
-            ${TRADES.map((t) => `<a href="/${t.page}"${t.page === active ? ' aria-current="page"' : ''}><span class="code">${t.code}</span><strong data-i18n="trade.${t.key}">${t.name}</strong><span>${t.blurb}</span></a>`).join('')}
+            ${SERVICE_PAGES.map((t) => `<a href="/${t.page}"${t.page === active ? ' aria-current="page"' : ''}><span class="code">${t.code}</span><strong data-i18n="trade.${t.key}">${esc(t.name)}</strong><span>${t.blurb}</span></a>`).join('')}
           </div>
         </li>
         ${navLink('/portfolio-gallery.html', 'Projects', 'nav.projects')}
@@ -153,7 +158,7 @@ export function header(active) {
   </div>
 </header>
 <div class="sheet" id="menu-sheet" aria-label="Menu">
-  ${TRADES.map((t) => `<a href="/${t.page}"><span data-i18n="trade.${t.key}">${t.name}</span><span class="code">${t.code}</span></a>`).join('')}
+  ${SERVICE_PAGES.map((t) => `<a href="/${t.page}"><span data-i18n="trade.${t.key}">${esc(t.name)}</span><span class="code">${t.code}</span></a>`).join('')}
   <a href="/portfolio-gallery.html"><span data-i18n="nav.projects">Projects</span></a>
   <a href="/#digital"><span data-i18n="nav.digital">Websites &amp; Apps</span></a>
   <a href="/#book"><span data-i18n="nav.book">Book a visit</span></a>
@@ -174,7 +179,7 @@ export function footer() {
       </div>
       <div>
         <h2 data-i18n="nav.services">Services</h2>
-        <ul><li><a href="/#digital" data-i18n="nav.digital">Websites &amp; Apps</a></li>${TRADES.map((t) => `<li><a href="/${t.page}" data-i18n="trade.${t.key}">${t.name}</a></li>`).join('')}</ul>
+        <ul><li><a href="/#digital" data-i18n="nav.digital">Websites &amp; Apps</a></li><li><a href="/${AUTOMATION.page}" data-i18n="trade.automation">Automation &amp; AI Agents</a></li>${TRADES.map((t) => `<li><a href="/${t.page}" data-i18n="trade.${t.key}">${t.name}</a></li>`).join('')}</ul>
       </div>
       <div>
         <h2 data-i18n="footer.company">Company</h2>
@@ -205,6 +210,7 @@ export function footer() {
     <header><strong data-i18n="dock.title">Chat with Auxonium</strong><span data-i18n="dock.sub">Choose a service and start a conversation on WhatsApp.</span></header>
     <ul>
       <li><a href="${wa('Hi Auxonium, I would like to discuss a website or app project.')}" target="_blank" rel="noopener"><span data-i18n="nav.digital">Websites &amp; Apps</span>${icon('arrow', 'flip')}</a></li>
+      <li><a href="${wa('Hi Auxonium, I would like to discuss automation or an AI agent for my business.')}" target="_blank" rel="noopener"><span data-i18n="trade.automation">Automation &amp; AI Agents</span><span class="code">${AUTOMATION.code}</span></a></li>
       ${TRADES.map((t) => `<li><a href="${wa(`Hi Auxonium, I need help with ${t.name}.`)}" target="_blank" rel="noopener"><span data-i18n="trade.${t.key}">${t.name}</span><span class="code">${t.code}</span></a></li>`).join('')}
       <li><a href="${wa('Hi Auxonium, I have an urgent call-out.')}" target="_blank" rel="noopener"><span data-i18n="dock.urgent">Urgent call-out</span>${icon('arrow', 'flip')}</a></li>
     </ul>
@@ -313,15 +319,33 @@ function serviceItem(svc, it) {
   </article>`;
 }
 
+// Automation hero: an authored run log of one agent handling an enquiry, in place of a photo.
+const RUN_STEPS = [
+  ['09:41:02', 'Trigger', 'New WhatsApp enquiry received', 'done'],
+  ['09:41:05', 'AI agent', 'Reads the request and checks availability', 'done'],
+  ['09:41:09', 'CRM', 'Lead created and assigned to sales', 'done'],
+  ['09:41:12', 'Reply', 'Booking options sent to the customer', 'done'],
+  ['09:41:14', 'Approval', 'Quotation drafted, waiting for your sign-off', 'wait'],
+];
+function runSheet() {
+  return `<figure class="run-sheet" aria-labelledby="run-cap">
+        <div class="run-sheet__head"><strong>Enquiry to booking</strong><span class="code code--copper">AX-AU-04</span></div>
+        <ol class="run-sheet__steps">${RUN_STEPS.map(([t, k, d, st]) => `<li data-state="${st}"><span class="num">${t}</span><span class="run-sheet__kind">${k}</span><span>${esc(d)}</span><span class="run-sheet__state">${st === 'done' ? 'Done' : 'Needs you'}</span></li>`).join('')}</ol>
+        <div class="titleblock"><div><span>Steps</span><strong class="num">5</strong></div><div><span>People needed</span><strong class="num">1</strong></div><div><span>Runs</span><strong>Day and night</strong></div></div>
+        <figcaption id="run-cap">Illustrative run of an AI agent workflow: four steps run automatically, one waits for a person.</figcaption>
+      </figure>`;
+}
+
 export function servicePage(key) {
   const svc = services[key];
-  const trade = TRADES.find((t) => t.key === key);
+  const trade = SERVICE_PAGES.find((t) => t.key === key);
   const groups = svc.groups;
   const multi = groups.length > 1;
   const subnav = multi ? `<nav class="subnav" aria-label="${esc(svc.name)} sections"><div class="wrap"><ul>${groups.map((g) => `<li><a href="#${slug(g.title)}">${esc(g.title.replace(/ (Solutions|Services)( & Migration)?$/, '').replace(' & On-Premises', ''))}</a></li>`).join('')}</ul></div></nav>` : '';
   const body = groups.map((g) => `<section class="group" id="${g.title ? slug(g.title) : 'services'}" ${multi ? `aria-labelledby="h-${slug(g.title)}"` : ''}>
     ${g.title ? `<div class="group__head"><h2 id="h-${slug(g.title)}">${esc(g.title)}</h2>${g.desc ? `<p>${esc(g.desc)}</p>` : ''}</div>` : ''}
     <div class="svc-list">${g.items.map((it) => serviceItem(svc, it)).join('')}</div>
+    ${g.link ? `<p class="group__link"><a class="link-arrow" href="${g.link.href}"><span>${esc(g.link.label)}</span>${icon('arrow')}</a></p>` : ''}
     ${g.notes ? `<div class="notes">${g.notes.map((n) => `<div><h3 class="code">${esc(n.title)}</h3><p>${esc(n.desc)}</p></div>`).join('')}</div>` : ''}
   </section>`).join('');
   const standards = svc.standards.length ? `<section class="section" aria-labelledby="h-std"><div class="wrap">
@@ -340,9 +364,9 @@ export function servicePage(key) {
           <a class="btn btn--line" href="/#contact"><span data-i18n="cta.requestQuote">Request a quote</span></a>
         </div>
       </div>
-      <figure class="svc-photo">
+      ${TRADE_PHOTO[key] ? `<figure class="svc-photo">
         ${wideImg(TRADE_PHOTO[key].key, TRADE_PHOTO[key].alt, '(min-width: 900px) 46vw, 92vw', 'fetchpriority="high"')}
-      </figure>
+      </figure>` : runSheet()}
     </div>
   </section>
   ${subnav}
