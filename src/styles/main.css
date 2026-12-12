@@ -522,8 +522,14 @@ body[data-menu="true"] .actionbar, body[data-menu="true"] .dock { display: none;
 }
 
 /* service hero: the trade photo fills the right column */
-.svc-photo { position: relative; margin: 0; }
-.svc-photo > img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; border: 1px solid var(--seam-strong); box-shadow: var(--shadow-plate); background: var(--ivory-deep); }
+.svc-photo { position: relative; margin: 0; overflow: hidden; border-radius: 4px; border: 1px solid var(--seam-strong); box-shadow: var(--shadow-plate); background: var(--ivory-deep); }
+.svc-photo > img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transform-origin: 60% 50%; }
+/* Header photo settles from a slight push-in on load, and leans in on hover. Transform only; cut under reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .svc-photo > img { animation: photo-settle 1.8s var(--ease-out) both; transition: transform 900ms var(--ease-out); }
+  .svc-photo:hover > img { transform: scale(1.03); }
+}
+@keyframes photo-settle { from { transform: scale(1.06); } to { transform: scale(1); } }
 /* service items and project sheets */
 .svc-item__photo { margin: 0 0 var(--space-2); aspect-ratio: 4 / 3; overflow: hidden; border-radius: 3px; border: 1px solid var(--seam-strong); background: var(--ivory-deep); }
 .svc-item__photo img { width: 100%; height: 100%; object-fit: cover; }

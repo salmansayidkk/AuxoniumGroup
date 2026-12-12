@@ -33,9 +33,9 @@ export const PROJECTS = [
 // Wide headers have -1800/-900 files (16:9); cards have -800/-480 files (4:3).
 const TRADE_PHOTO = {
   it: { key: 'generated-it-hero', alt: 'Illustrative image of organised servers, network switches and patch panels adjoining an office' },
-  ac: { key: 'ac-hero', alt: 'Technician testing a rooftop AC condenser' },
-  electrical: { key: 'el-hero', alt: 'Distribution board with breakers and colour-coded wiring' },
-  fitout: { key: 'fo-hero', alt: 'Finished open-plan office fit-out with joinery and linear lighting' },
+  ac: { key: 'generated-ac-hero', alt: 'Illustrative image of a technician with a tablet checking a row of rooftop AC condensers above a city skyline at dusk' },
+  electrical: { key: 'generated-el-hero', alt: 'Illustrative image of an open main distribution board with neatly dressed colour-coded wiring and a gloved hand holding a voltage tester' },
+  fitout: { key: 'generated-fo-hero', alt: 'Illustrative image of a finished office fit-out with glass partition meeting rooms, a fluted timber reception desk and a cove-lit ceiling' },
 };
 const ITEM_PHOTO = {
   'AX-IT-01': ['generated-it-office', 'Illustrative image of office workstations beside a managed IT equipment rack'],
@@ -84,9 +84,9 @@ const HERO_TILE = {
 };
 const PLATE_PHOTO = {
   it: ['it-servers', 'Rows of server cabinets in a data room'],
-  ac: ['ac-maint', 'Pressure gauges connected during AC servicing'],
-  electrical: ['el-lighting', 'Pendant lights over a workspace'],
-  fitout: ['fo-floor', 'Installer laying timber flooring'],
+  ac: ['generated-ac-card', 'Illustrative image of a technician with a tablet checking rooftop AC condensers'],
+  electrical: ['generated-el-card', 'Illustrative image of a gloved hand testing an open distribution board with colour-coded wiring'],
+  fitout: ['generated-fo-card', 'Illustrative image of an office reception with a fluted timber desk beside glass partition meeting rooms'],
 };
 const PROJECT_PHOTO = {
   'SHT-01': ['pj-office', 'Open-plan office with workstations'],

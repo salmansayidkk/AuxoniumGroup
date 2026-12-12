@@ -63,3 +63,18 @@ Before replacing a photo, keep the same file names and sizes (`-1800`/`-900` for
 ## Photographic replacements
 
 The eight IT service diagrams have been replaced by generated photographic illustrations: `generated-it-{backup,email,azure,aws,hybrid,cost,automation,security}-*.jpg`. These represent service scenarios, not actual Auxonium staff, projects, vendor facilities, or product screenshots. Diagram source files are retained but no longer displayed.
+
+## AC, electrical and fit-out imagery — Higgsfield, December 2026
+
+AI-generated with Higgsfield. These are illustrative images of each trade, not photographs of an Auxonium job, staff member or client site.
+
+| File key | Used for | Notes |
+|---|---|---|
+| `generated-ac-hero` | AC trade header (service page and home band) | Rooftop condensers with a technician. Manufacturer logos on the units were blurred. |
+| `generated-ac-card` | AC plate on the home page | 4:3 crop of the same image. |
+| `generated-el-hero` | Electrical trade header | Main distribution board with a voltage tester. Cropped to drop a cut-off door label and an edge artefact. |
+| `generated-el-card` | Electrical plate on the home page | 4:3 crop of the same image. |
+| `generated-fo-hero` | Fit-out trade header | Office reception with glass partitions and fluted joinery. |
+| `generated-fo-card` | Fit-out plate on the home page | 4:3 crop of the same image. |
+
+The stock files these replaced (`ac-hero`, `el-hero`, `fo-hero`, `ac-maint`, `el-lighting`, `fo-floor`) are kept; `ac-maint`, `el-lighting` and `fo-floor` are still used on their service items.
