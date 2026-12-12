@@ -113,3 +113,47 @@
 .office-explore.btn { background: #26352b; color: #f2f5eb; border: 1px solid #b5cc9f; font-weight: 700; box-shadow: 0 4px 18px #0003; }
 .office-explore.btn:hover { background: #c4d7b1; color: #18231c; border-color: #c4d7b1; }
 .office-explore.btn:focus-visible { outline: 3px solid #e5f2d8; outline-offset: 5px; }
+
+/* ---------- cinematic home hero: full-bleed photo, copy on the dark left ---------- */
+.hero--cinema { --cinema-accent: #e9c9d0; isolation: isolate; display: flex; flex-direction: column; justify-content: flex-end; min-height: min(90svh, 980px); background: var(--night); color: var(--night-ink); border-bottom: 0; }
+.hero-media { position: absolute; inset: 0; z-index: -1; overflow: hidden; }
+.hero-media picture, .hero-media img { display: block; width: 100%; height: 100%; }
+.hero-media img { object-fit: cover; object-position: 72% 50%; transform-origin: 70% 55%; }
+.hero-media::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background:
+    linear-gradient(90deg, rgb(26 27 30 / .92) 0%, rgb(26 27 30 / .84) 26%, rgb(26 27 30 / .45) 46%, rgb(26 27 30 / 0) 62%),
+    linear-gradient(0deg, rgb(26 27 30 / .88) 0%, rgb(26 27 30 / 0) 26%),
+    linear-gradient(180deg, rgb(26 27 30 / .35) 0%, rgb(26 27 30 / 0) 14%); }
+[dir="rtl"] .hero-media picture { transform: scaleX(-1); }
+.hero--cinema .hero__grid { grid-template-columns: minmax(0, 620px); min-height: 0; flex: 1; align-content: center; padding-block: 72px 48px; }
+.hero--cinema .hero__copy { gap: 20px; }
+.hero--cinema h1 { color: var(--night-ink); font-size: clamp(3rem, 5.2vw, 5.6rem); max-width: 13ch; text-shadow: 0 2px 30px rgb(0 0 0 / .35); }
+.hero--cinema .hero__copy h1 em { color: var(--cinema-accent); }
+.hero--cinema .eyebrow { color: var(--cinema-accent); letter-spacing: .14em; }
+.hero--cinema .lede { color: #d6d1c8; max-width: 46ch; }
+.hero--cinema .hero-note { color: var(--night-ink-2); }
+.hero--cinema .hero-services a { color: var(--night-ink); border-color: rgb(233 229 221 / .34); background: rgb(26 27 30 / .35); backdrop-filter: blur(6px); }
+.hero--cinema .hero-services a:hover { background: var(--night-ink); color: var(--night); border-color: var(--night-ink); }
+.hero--cinema .btn--primary { background: var(--burgundy); color: var(--paper); border-radius: 3px; box-shadow: inset 0 1px 0 rgb(255 255 255 / .14), 0 10px 28px -10px rgb(105 9 36 / .9); }
+.hero--cinema .btn--primary:hover { background: var(--burgundy-press); color: var(--paper); }
+.hero--cinema .office-explore.btn { display: inline-flex; margin: 0; background: rgb(26 27 30 / .4); color: var(--night-ink); border: 1px solid var(--night-ink-2); border-radius: 3px; box-shadow: none; backdrop-filter: blur(6px); font-size: inherit; text-align: start; }
+.hero--cinema .office-explore.btn:hover { background: var(--night-ink); color: var(--night); border-color: var(--night-ink); }
+.hero--cinema .office-explore.btn:focus-visible { outline: 3px solid var(--cinema-accent); outline-offset: 4px; }
+.hero--cinema .digital-link { color: var(--night-ink); }
+.hero--cinema .credibility { position: relative; border-top-color: rgb(233 229 221 / .2); color: var(--night-ink-2); }
+.hero--cinema .credibility strong, .hero--cinema .credibility a { color: var(--night-ink); }
+@media (prefers-reduced-motion: no-preference) {
+  .hero-media img { animation: hero-settle 2.6s cubic-bezier(.16, 1, .3, 1) both; }
+}
+@keyframes hero-settle { from { transform: scale(1.06); } to { transform: scale(1); } }
+[dir="rtl"] .hero-media::after { transform: scaleX(-1); }
+@media (max-width: 699px) {
+  .hero--cinema { min-height: 0; }
+  .hero-media { bottom: auto; height: min(105vw, 70svh); }
+  .hero-media img { object-position: 50% 62%; }
+  .hero-media::after { background: linear-gradient(0deg, var(--night) 0%, rgb(26 27 30 / .92) 24%, rgb(26 27 30 / .4) 50%, rgb(26 27 30 / .1) 75%, rgb(26 27 30 / .35) 100%); transform: none; }
+  [dir="rtl"] .hero-media::after { transform: none; }
+  .hero--cinema .hero__grid { padding-block: min(70vw, 46svh) 32px; }
+  .hero--cinema h1 { font-size: clamp(2.7rem, 12vw, 3.6rem); }
+  .hero--cinema .office-explore.btn { width: 100%; justify-content: center; }
+}

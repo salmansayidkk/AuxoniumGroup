@@ -78,3 +78,12 @@ AI-generated with Higgsfield. These are illustrative images of each trade, not p
 | `generated-fo-card` | Fit-out plate on the home page | 4:3 crop of the same image. |
 
 The stock files these replaced (`ac-hero`, `el-hero`, `fo-hero`, `ac-maint`, `el-lighting`, `fo-floor`) are kept; `ac-maint`, `el-lighting` and `fo-floor` are still used on their service items.
+
+## Home hero — Higgsfield, December 2026
+
+| File key | Used for | Notes |
+|---|---|---|
+| `generated-home-hero` (`-2560`, `-1800`, `-900`) | Full-width home hero background | AI-generated with Higgsfield: an executive office at night over the Dubai skyline. Illustrative, not an Auxonium job or client site. The garbled text on the desk monitor and on two skyline building signs was softened with a blur. |
+| `generated-home-hero-mobile-900` | Home hero on phones (4:5) | Crop of the same image, centred on the desk and the skyline. |
+
+The architectural cutaway (`auxonium-connected-workspace.jpg`) left the hero; it remains as the still fallback inside the interactive 3D concept dialog. An alternative hero candidate (a lit office corridor with a server room and meeting table) is kept outside the repo in `higgsfield-raw/hero-a.png`.

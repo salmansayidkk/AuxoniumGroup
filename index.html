@@ -9,7 +9,13 @@
 <!-- @header -->
 <main id="main">
 
-  <section class="hero digital-hero all-services-hero" aria-labelledby="h-hero">
+  <section class="hero digital-hero all-services-hero hero--cinema" aria-labelledby="h-hero">
+    <div class="hero-media">
+      <picture>
+        <source media="(max-width: 699px)" srcset="/photos/generated-home-hero-mobile-900.jpg" width="900" height="1125">
+        <img src="/photos/generated-home-hero-1800.jpg" srcset="/photos/generated-home-hero-900.jpg 900w, /photos/generated-home-hero-1800.jpg 1800w, /photos/generated-home-hero-2560.jpg 2560w" sizes="100vw" width="2560" height="1440" alt="Illustrative image of a finished executive office at night, with a walnut desk, a burgundy chair and floor-to-ceiling windows over the Dubai skyline" fetchpriority="high" decoding="async">
+      </picture>
+    </div>
     <div class="wrap hero__grid">
       <div class="hero__copy">
         <p class="eyebrow" data-i18n="digital.eyebrow">SPACES. TECHNOLOGY. EVERYTHING CONNECTED.</p>
@@ -24,18 +30,11 @@
         </nav>
         <div class="hero__actions">
           <a class="btn btn--primary" href="#contact"><span data-i18n="hero.cta">Tell us what you need</span><span aria-hidden="true">↗</span></a>
+          <button class="btn btn--ghost-night office-explore" type="button" data-open-office aria-haspopup="dialog"><span data-i18n="explorer.open">Explore the interactive 3D concept</span><span aria-hidden="true">↗</span></button>
           <a class="digital-link" href="#services" data-i18n="digital.explore">Explore our services ↓</a>
         </div>
         <p class="hero-note" data-i18n="digital.location">Based in the UAE. Built around your business.</p>
       </div>
-      <figure class="all-services-visual office-portrait" data-office-portrait>
-        <div class="showcase__label"><span data-i18n="hero.visualLabel">EVERY DETAIL. WORKING TOGETHER.</span><span aria-hidden="true">↗</span></div>
-        <div class="office-portrait__stage">
-          <img src="/photos/auxonium-connected-workspace.jpg" width="1448" height="1086" alt="Architectural illustration of an integrated office with glass meeting rooms, IT servers, website and app screens, air-conditioning ducts and electrical infrastructure." fetchpriority="high" decoding="async">
-        </div>
-        <button class="btn btn--ghost-night office-explore" type="button" data-open-office aria-haspopup="dialog"><span data-i18n="explorer.open">Explore the interactive 3D concept</span><span aria-hidden="true">↗</span></button>
-        <figcaption data-i18n="hero.caption">One connected vision — an illustration of our expertise.</figcaption>
-      </figure>
     </div>
     <div class="wrap credibility"><span><strong>45+</strong> projects across our services</span><span><strong>7</strong> Emirates covered</span><span>Connected expertise.<br><strong>Practical delivery.</strong></span><a href="#projects">Explore our experience <span aria-hidden="true">↗</span></a></div>
   </section>
