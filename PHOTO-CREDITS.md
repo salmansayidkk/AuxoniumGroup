@@ -83,7 +83,7 @@ The stock files these replaced (`ac-hero`, `el-hero`, `fo-hero`, `ac-maint`, `el
 
 | File key | Used for | Notes |
 |---|---|---|
-| `generated-home-hero` (`-2560`, `-1800`, `-900`) | Full-width home hero background | AI-generated with Higgsfield: an executive office at night over the Dubai skyline. Illustrative, not an Auxonium job or client site. The garbled text on the desk monitor and on two skyline building signs was softened with a blur. |
-| `generated-home-hero-mobile-900` | Home hero on phones (4:5) | Crop of the same image, centred on the desk and the skyline. |
+| `generated-home-hero` (`-2560`, `-1800`, `-900`) | Full-width home hero background | AI-generated with Higgsfield: an office at dusk with a fluted timber wall, a glass-walled server room, cove lighting with linear AC diffusers and a meeting table over the Dubai skyline. Illustrative, not an Auxonium job or client site. Garbled lettering on three skyline building signs was softened with a blur. |
+| `generated-home-hero-mobile-900` | Home hero on phones (4:5) | Crop of the same image: server room, skyline and meeting table. |
 
-The architectural cutaway (`auxonium-connected-workspace.jpg`) left the hero; it remains as the still fallback inside the interactive 3D concept dialog. An alternative hero candidate (a lit office corridor with a server room and meeting table) is kept outside the repo in `higgsfield-raw/hero-a.png`.
+The architectural cutaway (`auxonium-connected-workspace.jpg`) left the hero; it remains as the still fallback inside the interactive 3D concept dialog. The other candidate (a dark executive office at night) is kept outside the repo in `higgsfield-raw/hero-b.png`.
