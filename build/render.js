@@ -299,6 +299,27 @@ export function projectSheets(list = PROJECTS) {
 // ---------- service pages ----------
 const slug = (s) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
+// Workflow diagrams (automation page): one vertical run of steps, each marked by what does the work.
+const FLOW_KIND = { trigger: 'Trigger', auto: 'Automatic', ai: 'AI', person: 'Person', done: 'Result' };
+function flowDiagram(it) {
+  return `<figure class="flow" aria-labelledby="flow-${it.code}">
+        <figcaption id="flow-${it.code}">Example workflow</figcaption>
+        <ol>${it.flow.map((f) => `<li data-kind="${f.k}"><span class="flow__kind">${FLOW_KIND[f.k]}</span><span class="flow__text">${esc(f.t)}</span></li>`).join('')}</ol>
+      </figure>`;
+}
+
+function flowOverview(o) {
+  return `<section class="overview" aria-labelledby="h-overview">
+    <div class="group__head"><h2 id="h-overview">${esc(o.title)}</h2><p>${esc(o.desc)}</p></div>
+    <ol class="overview__cols">${o.columns.map((c, i) => `<li class="overview__col${c.core ? ' overview__col--core' : ''}${c.people ? ' overview__col--people' : ''}">
+      <h3>${esc(c.label)}</h3>
+      <ul>${c.items.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
+      ${i < o.columns.length - 1 ? `<span class="overview__arrow">${icon('arrow', 'flip')}</span>` : ''}
+    </li>`).join('')}</ol>
+    <ul class="flow-legend" aria-label="Key to the workflow diagrams">${Object.entries(FLOW_KIND).map(([k, l]) => `<li data-kind="${k}">${l}</li>`).join('')}</ul>
+  </section>`;
+}
+
 function serviceItem(svc, it) {
   const visible = it.list.slice(0, 8);
   const rest = it.list.slice(8);
@@ -306,7 +327,7 @@ function serviceItem(svc, it) {
   const ph = ITEM_PHOTO[it.code];
   return `<article class="svc-item" id="${slug(it.title)}" data-reveal>
     <div class="svc-item__lead">
-      ${ph ? `<figure class="svc-item__photo">${cardImg(ph[0], ph[1], '(min-width: 900px) 34vw, 92vw')}</figure>` : ''}
+      ${it.flow ? flowDiagram(it) : ph ? `<figure class="svc-item__photo">${cardImg(ph[0], ph[1], '(min-width: 900px) 34vw, 92vw')}</figure>` : ''}
       <div class="svc-item__title"><h3>${esc(it.title)}</h3><span class="code code--copper">${it.code}</span></div>
       <p>${esc(it.desc)}</p>
       <a class="btn btn--line btn--sm" href="${ask}" target="_blank" rel="noopener">${icon('wa')}<span>Ask about this</span></a>
@@ -371,6 +392,7 @@ export function servicePage(key) {
   </section>
   ${subnav}
   <div class="wrap">
+    ${svc.overview ? flowOverview(svc.overview) : ''}
     ${!multi ? `<div class="group__head" style="padding-top:var(--space-8);margin-bottom:0"><h2>${esc(svc.servicesTitle.replace('Fitout', 'Fit-out').replace(/^Comprehensive (.+) (Services|Solutions)$/, (m, n) => `Every ${/^[A-Z]+$/.test(n) ? n : n.toLowerCase()} service we offer`))}</h2>${svc.servicesDesc ? `<p>${esc(svc.servicesDesc)}</p>` : ''}</div>` : ''}
     ${body}
   </div>

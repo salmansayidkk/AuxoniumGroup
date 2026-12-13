@@ -827,6 +827,28 @@
        "Monitoring and alerting when something fails",
        "Self-hosted or cloud n8n setup",
        "Documentation of every workflow we build"
+      ],
+      "flow": [
+       {
+        "k": "trigger",
+        "t": "Website form enquiry arrives"
+       },
+       {
+        "k": "auto",
+        "t": "Details checked and cleaned"
+       },
+       {
+        "k": "auto",
+        "t": "Contact created in your CRM"
+       },
+       {
+        "k": "auto",
+        "t": "Sales team alerted on WhatsApp"
+       },
+       {
+        "k": "done",
+        "t": "Customer gets an instant reply"
+       }
       ]
      },
      {
@@ -841,6 +863,28 @@
        "WhatsApp, email and messaging channels",
        "Custom API endpoints for your own systems",
        "Secure credential handling and access control"
+      ],
+      "flow": [
+       {
+        "k": "trigger",
+        "t": "Order paid in your online store"
+       },
+       {
+        "k": "auto",
+        "t": "Customer matched in accounting"
+       },
+       {
+        "k": "auto",
+        "t": "Invoice created and stock updated"
+       },
+       {
+        "k": "auto",
+        "t": "Delivery team notified"
+       },
+       {
+        "k": "done",
+        "t": "Every system shows the same order"
+       }
       ]
      },
      {
@@ -855,6 +899,28 @@
        "Quotation and proposal generation",
        "Data cleaning and enrichment",
        "Human review queue for exceptions"
+      ],
+      "flow": [
+       {
+        "k": "trigger",
+        "t": "Supplier invoice lands in the inbox"
+       },
+       {
+        "k": "ai",
+        "t": "AI reads supplier, amounts and dates"
+       },
+       {
+        "k": "person",
+        "t": "Unclear invoices sent for review"
+       },
+       {
+        "k": "auto",
+        "t": "Bill posted to your accounting system"
+       },
+       {
+        "k": "done",
+        "t": "PDF filed and supplier recorded"
+       }
       ]
      }
     ],
@@ -893,6 +959,28 @@
        "Choice of AI model to suit cost and privacy",
        "Approval steps before sensitive actions",
        "Logs of every conversation and action"
+      ],
+      "flow": [
+       {
+        "k": "trigger",
+        "t": "Customer asks a question"
+       },
+       {
+        "k": "ai",
+        "t": "Agent checks your documents and systems"
+       },
+       {
+        "k": "ai",
+        "t": "Answer or booking drafted"
+       },
+       {
+        "k": "person",
+        "t": "Sensitive actions wait for approval"
+       },
+       {
+        "k": "done",
+        "t": "Conversation saved to the CRM"
+       }
       ]
      },
      {
@@ -909,6 +997,28 @@
        "Choice of AI model provider",
        "Tool and permission limits set per task",
        "Ongoing tuning as your needs change"
+      ],
+      "flow": [
+       {
+        "k": "trigger",
+        "t": "Scheduled every morning at 8:00"
+       },
+       {
+        "k": "ai",
+        "t": "Agent gathers yesterday’s sales and tasks"
+       },
+       {
+        "k": "ai",
+        "t": "Uses the skills it has learned for your team"
+       },
+       {
+        "k": "auto",
+        "t": "Summary sent to your team chat"
+       },
+       {
+        "k": "done",
+        "t": "Follow-up questions answered in the chat"
+       }
       ]
      },
      {
@@ -923,6 +1033,28 @@
        "Lead capture with structured hand-off",
        "Opening hours and escalation rules",
        "Conversation history saved to your CRM"
+      ],
+      "flow": [
+       {
+        "k": "trigger",
+        "t": "Message on WhatsApp, web or email"
+       },
+       {
+        "k": "ai",
+        "t": "Assistant answers common questions"
+       },
+       {
+        "k": "ai",
+        "t": "Collects name, need and timing"
+       },
+       {
+        "k": "person",
+        "t": "Qualified lead handed to your team"
+       },
+       {
+        "k": "done",
+        "t": "Full history saved to the CRM"
+       }
       ]
      }
     ],
@@ -959,6 +1091,28 @@
        "Dashboards for pipeline, sources and conversion",
        "Integration with email, calendar and accounting",
        "Team training and written guides"
+      ],
+      "flow": [
+       {
+        "k": "trigger",
+        "t": "Lead enters the pipeline"
+       },
+       {
+        "k": "auto",
+        "t": "Owner assigned and task created"
+       },
+       {
+        "k": "auto",
+        "t": "Reminders before each follow-up"
+       },
+       {
+        "k": "auto",
+        "t": "Quote generated from CRM data"
+       },
+       {
+        "k": "done",
+        "t": "Pipeline dashboard updates itself"
+       }
       ]
      },
      {
@@ -973,6 +1127,28 @@
        "Instant acknowledgement messages",
        "Follow-up reminders and escalation",
        "Lost-lead and win-back sequences"
+      ],
+      "flow": [
+       {
+        "k": "trigger",
+        "t": "Enquiry from any channel"
+       },
+       {
+        "k": "ai",
+        "t": "Lead scored and qualified"
+       },
+       {
+        "k": "auto",
+        "t": "Routed to the right person"
+       },
+       {
+        "k": "auto",
+        "t": "Acknowledgement sent within a minute"
+       },
+       {
+        "k": "person",
+        "t": "Escalated if nobody follows up"
+       }
       ]
      },
      {
@@ -987,6 +1163,28 @@
        "Campaign and source tracking",
        "Review and feedback requests",
        "Performance reports delivered on schedule"
+      ],
+      "flow": [
+       {
+        "k": "trigger",
+        "t": "Customer joins or buys"
+       },
+       {
+        "k": "auto",
+        "t": "Placed in the right segment"
+       },
+       {
+        "k": "auto",
+        "t": "Personalised sequence starts"
+       },
+       {
+        "k": "auto",
+        "t": "Review request after delivery"
+       },
+       {
+        "k": "done",
+        "t": "Results reported every week"
+       }
       ]
      }
     ]
@@ -1007,6 +1205,28 @@
        "Staff scheduling and timesheets",
        "Admin panels for your data",
        "Role-based access for your team"
+      ],
+      "flow": [
+       {
+        "k": "trigger",
+        "t": "Team submits a request in the tool"
+       },
+       {
+        "k": "auto",
+        "t": "Routed to the right department"
+       },
+       {
+        "k": "auto",
+        "t": "Status tracked on a shared board"
+       },
+       {
+        "k": "person",
+        "t": "Manager approves where needed"
+       },
+       {
+        "k": "done",
+        "t": "Dashboard shows workload and timing"
+       }
       ]
      },
      {
@@ -1021,6 +1241,28 @@
        "Payment links and status updates",
        "WhatsApp and email notifications",
        "Mobile-friendly web apps"
+      ],
+      "flow": [
+       {
+        "k": "trigger",
+        "t": "Customer books online"
+       },
+       {
+        "k": "auto",
+        "t": "Availability checked in real time"
+       },
+       {
+        "k": "auto",
+        "t": "Confirmation sent by WhatsApp and email"
+       },
+       {
+        "k": "auto",
+        "t": "Your team sees the job in their system"
+       },
+       {
+        "k": "done",
+        "t": "Customer tracks progress in the portal"
+       }
       ]
      },
      {
@@ -1035,6 +1277,28 @@
        "Usage and cost reporting",
        "Changes and new workflows on request",
        "Documentation kept up to date"
+      ],
+      "flow": [
+       {
+        "k": "trigger",
+        "t": "A workflow run fails"
+       },
+       {
+        "k": "auto",
+        "t": "Monitoring catches it straight away"
+       },
+       {
+        "k": "auto",
+        "t": "Auxonium is alerted"
+       },
+       {
+        "k": "person",
+        "t": "We fix the cause and re-run it"
+       },
+       {
+        "k": "done",
+        "t": "Monthly report on runs and costs"
+       }
       ]
      }
     ]
@@ -1061,6 +1325,54 @@
   "cta": {
    "title": "What could run itself in your business?",
    "desc": "Tell us about the task your team repeats most. We will suggest what to automate first and how."
+  },
+  "overview": {
+   "title": "How it fits together",
+   "desc": "Requests arrive from the channels your customers already use. Workflows and AI agents do the routine work in the middle, update your business systems, and bring your team in only where a decision is needed.",
+   "columns": [
+    {
+     "label": "Where work arrives",
+     "items": [
+      "Website forms",
+      "WhatsApp",
+      "Email",
+      "Phone and chat",
+      "Online orders",
+      "Scheduled times"
+     ]
+    },
+    {
+     "label": "What we build",
+     "items": [
+      "n8n workflows",
+      "AI agents",
+      "Hermes agents",
+      "Integrations and APIs",
+      "Custom software"
+     ],
+     "core": true
+    },
+    {
+     "label": "Where it lands",
+     "items": [
+      "CRM",
+      "Accounting",
+      "Spreadsheets and databases",
+      "Calendars and booking",
+      "Reports and dashboards"
+     ]
+    },
+    {
+     "label": "Who stays in charge",
+     "items": [
+      "Approvals",
+      "Exceptions",
+      "Escalations",
+      "Weekly results"
+     ],
+     "people": true
+    }
+   ]
   }
  }
 }
