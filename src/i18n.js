@@ -31,6 +31,7 @@ const AR = {
   'nav.pricing': 'الأسعار',
   'nav.book': 'احجز زيارة',
   'nav.contact': 'تواصل معنا',
+  'trade.automation': 'الأتمتة ووكلاء الذكاء الاصطناعي',
   'trade.it': 'حلول تقنية المعلومات',
   'trade.ac': 'صيانة وتركيب المكيفات',
   'trade.electrical': 'الأعمال الكهربائية',

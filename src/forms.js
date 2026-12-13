@@ -2,6 +2,7 @@
 // Values are only ever written with textContent / option constructors (no HTML sinks).
 const SUB = {
   'Websites & Apps': ['Business website', 'E-commerce store', 'Web or mobile app', 'Website redesign', 'Automation & integrations'],
+  'Automation & AI Agents': ['Workflow automation (n8n)', 'Custom AI agent', 'Hermes agent setup', 'WhatsApp or website assistant', 'CRM setup and workflows', 'Custom software or dashboard'],
   'IT Solutions': ['Office setup and rollouts', 'Networking and cabling', 'CCTV and access control', 'Servers and virtualization', 'Cloud (Microsoft 365, Azure, AWS)', 'Backup and disaster recovery', 'Hardware and OS installation', 'Email and domain', 'AMC or remote support'],
   'AC Mechanics': ['New installation', 'Preventive maintenance', 'Troubleshooting and repair', 'Ducting and air quality', 'Gas refill and charging', 'VRF/VRV systems'],
   'Electrical Works': ['Wiring and panel works', 'Lighting and fixtures', 'Compliance and testing', 'Emergency call-out', 'Commercial electrical', 'Residential electrical'],

@@ -4,7 +4,7 @@ import * as R from './build/render.js';
 
 const root = import.meta.dirname;
 const pages = [
-  'index', 'it-services', 'ac-services', 'electrical-services', 'fitout-services',
+  'index', 'it-services', 'automation-services', 'ac-services', 'electrical-services', 'fitout-services',
   'portfolio-gallery', 'video-testimonials', 'thank-you',
 ];
 
